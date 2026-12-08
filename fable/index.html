@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Claude Fable 作品库</title><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script><script defer src="app.js"></script></head>
+<body><a class="skip" href="#works">跳到作品</a>
+<header class="hero"><div class="frame hero-inner"><div><a href="../" class="back-to-digest">← 返回 AI 日报</a><p class="kicker"><span></span> FABLE / WORKS ARCHIVE</p><h1>Claude Fable<br><em>作品库</em></h1><p class="intro">Fable 游戏与视频作品，只留有源码的。</p></div><div class="folio" aria-hidden="true"><span>01 /</span><span>作品</span><span>ARCHIVE</span></div></div></header>
+<main class="frame"><section class="overview" aria-label="收录概览"><p id="snapshot">正在打开目录…</p><div class="stats" id="stats"></div></section>
+<section class="tools" aria-label="查找与管理作品">
+<label class="search"><span>搜作品</span><input id="search" type="search" placeholder="标题、作者、标签、作品编号…" autocomplete="off"></label>
+<div class="facets">
+<label>类别<select id="category"><option value="">全部类别</option></select></label>
+<label>收录类型<select id="kind"><option value="">不限</option><option value="game">游戏</option><option value="video">视频</option></select></label>
+<label>代码<select id="code"><option value="">不限</option><option value="link">源码链接</option></select></label>
+<label>视频<select id="video"><option value="">不限</option><option value="link">在线或原站下载</option><option value="none">无视频入口</option></select></label>
+<label>归档批次<select id="batch"><option value="">全部条目</option><option value="latest">最近一批新增</option></select></label>
+<label>排序<select id="sort"><option value="likes">点赞最多</option><option value="bookmarks">收藏最多</option><option value="views">浏览最多</option><option value="addedOn">最近收录</option><option value="date">最近发布</option><option value="title">按标题</option></select></label>
+</div><div class="personal"><div class="toggles"><label><input id="starred" type="checkbox"> 我的收藏</label><label><input id="watched" type="checkbox"> 已看</label><button class="plain" id="clear" type="button">清空筛选</button></div><div class="transfer"><button id="export" type="button">导出标记</button><button id="import" type="button">导入标记</button><input id="import-file" type="file" accept="application/json,.json" hidden></div></div><p id="notice" aria-live="polite"></p></section>
+<section id="works" aria-label="作品列表" tabindex="-1"><div class="results"><h2>作品目录</h2><p id="counts" aria-live="polite"></p></div><div id="grid" class="grid"></div><div id="pagination" class="pagination" aria-label="翻页"></div></section>
+<details class="guide"><summary>收录历史</summary><ul id="update-history"></ul></details>
+<details class="guide"><summary>来源、热度与许可</summary><p>这里只发布索引和上游链接，不托管第三方源码、作品、视频或 Prompt 文件。链接到源码不等于取得再分发许可。未运行源项目的条目不代表本页验证过功能。</p><p>X 点赞来自不同时间的历史快照，未知的放在最后。GitHub 星标只是另一种参考，不混入 X 排名。收藏、已看与备注只保存在当前浏览器。</p></details>
+</main><footer class="frame">FABLE WORKS / 在线索引</footer><noscript>请启用 JavaScript 后刷新页面。</noscript></body></html>
