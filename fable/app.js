@@ -53,6 +53,103 @@
   for(const c of [...new Set(rows.map(x=>x.category))].sort(locale.compare)){const o=make('option',c);o.value=c;$('category').append(o)}
   const external=(label,url)=>{const a=make('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
   const download=(label,url)=>{const a=make('a',label,'local');a.href=url;a.download='';return a};
+  const demos=new Map([
+    ['repo:modelbehavioryt/claude-ai-kart-racer/10-minutes','https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/'],
+    ['repo:modelbehavioryt/claude-ai-kart-racer/1-hour','https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/']
+  ]);
+  const featured=[
+    ['2128890930107208027','三维场景','在云层间滑行，看看作者如何做出空间感。'],
+    ['repo:modelbehavioryt/claude-ai-kart-racer/10-minutes','同题赛车 · 10 分钟','和 1 小时版用同一个题目。'],
+    ['repo:modelbehavioryt/claude-ai-kart-racer/1-hour','同题赛车 · 1 小时','对比更长开发时间带来的变化。'],
+    ['2128480691809890782','制作拆解','看作者演示卡通塔防的制作过程。']
+  ];
+  const byId=new Map(rows.map(x=>[x.id,x]));
+  function previewSource(x){
+    if(demos.get(x.id)===x.workUrl)return {type:'demo',url:x.workUrl};
+    for(const link of [x.videoUrl,x.postUrl]){
+      if(!link)continue;
+      const u=new URL(link);
+      if(u.protocol!=='https:'||u.port)continue;
+      if(['x.com','www.x.com','twitter.com','www.twitter.com'].includes(u.hostname)){
+        const match=/^\/[A-Za-z0-9_]{1,15}\/status\/(\d{5,25})\/?$/.exec(u.pathname);
+        if(match)return {type:'x',url:link,id:match[1]};
+      }
+      let videoId='';
+      if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&u.pathname==='/watch')videoId=u.searchParams.get('v')||'';
+      if(u.hostname==='youtu.be')videoId=u.pathname.slice(1);
+      if(/^[\w-]{11}$/.test(videoId))return {type:'youtube',url:link,id:videoId};
+    }
+    return null;
+  }
+  let widgetPromise, previewVersion=0, opener=null;
+  function xWidgets(){
+    if(window.twttr?.widgets?.createTweet)return Promise.resolve(window.twttr.widgets);
+    if(widgetPromise)return widgetPromise;
+    const script=make('script');script.async=true;script.src='https://platform.x.com/widgets.js';
+    widgetPromise=new Promise((resolve,reject)=>{
+      const fail=()=>{clearTimeout(timer);script.remove();reject(Error('X unavailable'))};
+      const ok=api=>{if(!api?.widgets?.createTweet)return fail();clearTimeout(timer);resolve(api.widgets)};
+      const timer=setTimeout(fail,12000);
+      script.addEventListener('error',fail);
+      script.addEventListener('load',()=>{
+        if(window.twttr?.widgets?.createTweet)ok(window.twttr);
+        else if(window.twttr?.ready)window.twttr.ready(ok);
+        else fail();
+      });
+      document.head.append(script);
+    }).catch(error=>{widgetPromise=null;throw error});
+    return widgetPromise;
+  }
+  function showPreview(x,trigger){
+    const p=previewSource(x);const url=p?.url||x.workUrl||x.videoUrl||x.postUrl;if(!url)return;
+    const run=++previewVersion;opener=trigger;
+    const panel=$('preview-panel'),title=$('preview-title'),status=$('preview-status'),media=$('preview-media');
+    panel.hidden=false;title.textContent=x.title;status.textContent='';media.replaceChildren();
+    const links=$('preview-links');
+    links.replaceChildren(external(p?.type==='demo'?'在原站试玩':'打开原始演示',url));
+    if(x.codeUrl)links.append(external('查看源码',x.codeUrl));
+    if(x.prompts[0]?.url)links.append(external('作者 Prompt／资料',x.prompts[0].url));
+    title.focus({preventScroll:true});panel.scrollIntoView({block:'start'});
+    if(!p){status.textContent='原站未提供可内嵌的演示，请通过上方链接查看。';return}
+    if(p.type==='demo'||p.type==='youtube'){
+      const f=make('iframe',null,'effect-frame');f.title=x.title+(p.type==='demo'?' · 在线试玩':' · 视频演示');f.referrerPolicy=p.type==='youtube'?'strict-origin-when-cross-origin':'no-referrer';
+      f.setAttribute('allowfullscreen','');
+      if(p.type==='demo'){f.setAttribute('sandbox','allow-scripts');f.src=p.url;status.textContent='试玩来自作者站点；如果画面未加载，可打开原站。'}
+      else {f.src='https://www.youtube-nocookie.com/embed/'+p.id;status.textContent='来自 YouTube 的作者演示。'}
+      media.append(f);return;
+    }
+    const box=make('div',null,'x-preview');media.append(box);status.textContent='正在加载 X 官方卡片…';
+    const timeout=setTimeout(()=>{if(run===previewVersion)status.textContent='卡片暂未显示，可直接打开 X 原帖。'},14000);
+    xWidgets().then(api=>run===previewVersion?api.createTweet(p.id,box,{dnt:true,lang:'zh-cn',conversation:'none'}):null).then(widget=>{
+      if(run===previewVersion)status.textContent=widget?'X 官方原帖。视频需点播放。':'卡片未加载，可直接打开 X 原帖。';
+    }).catch(()=>{if(run===previewVersion)status.textContent='卡片未加载，可直接打开 X 原帖。'}).finally(()=>clearTimeout(timeout));
+  }
+  $('preview-close').addEventListener('click',()=>{
+    previewVersion++;$('preview-panel').hidden=true;$('preview-media').replaceChildren();opener?.focus();opener=null;
+  });
+  const canShow=x=>Boolean(previewSource(x)||x.workUrl||x.videoUrl||x.postUrl);
+  function rank(){
+    const metric=$('rank-metric').value==='githubStars'?'githubStars':'likes';
+    const isX=metric==='likes', label=isX?'X 点赞':'GitHub 星标';
+    const eligible=rows.filter(x=>x[metric]!==null).sort((a,b)=>b[metric]-a[metric]||(isX?(b.bookmarks??-1)-(a.bookmarks??-1):0)||locale.compare(a.title,b.title));
+    $('rank-note').textContent='全库前 '+Math.min(10,eligible.length)+' · '+label+'快照（'+nf.format(eligible.length)+' 件有数据，不含未知值）。不同作品的采集时间可能不同。'+(isX?' 同赞按收藏数排列。':' 不与 X 点赞混排。');
+    $('rank-list').replaceChildren(...eligible.slice(0,10).map((x,i)=>{
+      const row=make('li'), n=make('span',String(i+1).padStart(2,'0'),'rank-number'), info=make('div',null,'rank-info');
+      const source=isX?(x.likesSource||'来源时间未标注'):(x.githubStarsObservedAt||'采集时间未标注');
+      info.append(make('strong',x.title),make('span',[x.author,source].filter(Boolean).join(' · '),'rank-source'));
+      const score=make('span',nf.format(x[metric]),'rank-score');
+      row.append(n,info,score);
+      if(canShow(x)){const b=make('button','看效果');b.type='button';b.setAttribute('aria-label','看效果：'+x.title);b.addEventListener('click',()=>showPreview(x,b));row.append(b)}
+      else if(x.codeUrl)row.append(external('源码',x.codeUrl));
+      return row;
+    }));
+  }
+  $('rank-metric').addEventListener('change',rank);rank();
+  for(const [id,label,caption] of featured){
+    const x=byId.get(id);if(!x||!canShow(x))continue;
+    const tile=make('div',null,'showcase-tile'), b=make('button',x.title+' →');b.type='button';b.addEventListener('click',()=>showPreview(x,b));
+    tile.append(make('span',label,'eyebrow'),b,make('p',caption));$('showcase-list').append(tile);
+  }
   function card(x){
     const e=make('article',null,'card'), title=make('h3',x.title);
     e.append(make('p',x.category+(x.license?' · '+x.license:''),'eyebrow'),title);
@@ -72,6 +169,7 @@
     if(x.duration)m.append(make('span',typeof x.duration==='number'?nf.format(x.duration)+' 秒':x.duration));
     if(m.childNodes.length)e.append(m);
     const act=make('div',null,'actions');
+    if(previewSource(x)){const b=make('button','看效果');b.type='button';b.addEventListener('click',()=>showPreview(x,b));act.append(b)}
     if(x.workUrl&&x.workUrl!==x.postUrl&&x.workUrl!==x.videoUrl)act.append(external(x.game?'在线试玩':'作品页面',x.workUrl));
     if(x.videoPath){
       const show=make('button','播放包内视频');show.type='button';show.addEventListener('click',()=>{

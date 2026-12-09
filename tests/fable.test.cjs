@@ -37,3 +37,36 @@ test('Fable renders, ranks by X likes, and can find the new source and prompt',(
  ids.search.value='COLD SIGNAL';ids.search.events.input();
  assert.ok(find(ids.grid,'a').some(a=>a.href.endsWith('/prompts/brief.md')));
 });
+test('Fable leaderboard separates metrics, ranks globally, and opens a real demo only on demand',()=>{
+ const ids=Object.fromEntries([...read('fable/index.html').matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],new Element('stub')]));
+ ids.sort.value='likes';assert.ok(ids['rank-list']&&ids['showcase-list']&&ids['preview-media']);
+ const head=new Element('head');
+ const ctx=vm.createContext({window:{},document:{head,getElementById:id=>ids[id],createElement:k=>new Element(k),createTextNode:x=>x},localStorage:{getItem:()=>null,setItem:()=>{}},URL,setTimeout,clearTimeout});
+ vm.runInContext(read('fable/catalog.js'),ctx);vm.runInContext(read('fable/app.js'),ctx);
+ const rows=ctx.window.FABLE_CATALOG.items;
+ const list=()=>find(ids['rank-list'],'li');assert.equal(list().length,10);
+ const top=rows.filter(x=>Number.isFinite(x.likes)).sort((a,b)=>b.likes-a.likes)[0];
+ assert.ok(find(list()[0],'strong').some(x=>x.textContent===top.title));
+ ids['rank-metric'].value='githubStars';ids['rank-metric'].events.change();
+ const stars=rows.filter(x=>Number.isFinite(x.githubStars));
+ assert.equal(list().length,Math.min(10,stars.length));assert.match(ids['rank-note'].textContent,/GitHub/);
+ ids.search.value='not-a-work';ids.search.events.input();assert.equal(find(ids.grid,'h3').length,0);assert.ok(list().length);
+ assert.equal(head.childNodes.length,0);assert.equal(find(ids['preview-media'],'iframe').length,0);
+ const demo=find(ids['showcase-list'],'button').find(x=>x.textContent.includes('Zoomie Dash'));
+ assert.ok(demo);demo.events.click();
+ assert.equal(find(ids['preview-media'],'iframe')[0].src,'https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/');
+ assert.equal(ids['preview-panel'].hidden,false);
+ ids['preview-close'].events.click();assert.equal(find(ids['preview-media'],'iframe').length,0);
+});
+test('Showcase uses the official X video post with a direct-link fallback',async()=>{
+ const ids=Object.fromEntries([...read('fable/index.html').matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],new Element('stub')]));
+ ids.sort.value='likes';const calls=[];const widgets={createTweet:(id,_target,opts)=>{calls.push([id,opts.dnt]);return undefined}};
+ const ctx=vm.createContext({window:{twttr:{widgets}},document:{getElementById:id=>ids[id],createElement:k=>new Element(k),createTextNode:x=>x},localStorage:{getItem:()=>null,setItem:()=>{}},URL,setTimeout,clearTimeout});
+ vm.runInContext(read('fable/catalog.js'),ctx);vm.runInContext(read('fable/app.js'),ctx);
+ assert.deepEqual(calls,[]);
+ find(ids['showcase-list'],'button').find(x=>x.textContent.includes('The Last Lantern')).events.click();
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.deepEqual(calls,[['2128626764901646456',true]]);
+ assert.ok(find(ids['preview-links'],'a').some(a=>a.href==='https://x.com/kevin_t_ngo/status/2128626764901646456'));
+ assert.match(ids['preview-status'].textContent,/可直接打开/);
+});

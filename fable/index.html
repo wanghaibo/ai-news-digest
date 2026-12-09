@@ -3,6 +3,27 @@
 <body><a class="skip" href="#works">跳到作品</a>
 <header class="hero"><div class="frame hero-inner"><div><a href="../" class="back-to-digest">← 返回 AI 日报</a><p class="kicker"><span></span> FABLE / WORKS ARCHIVE</p><h1>Claude Fable<br><em>作品库</em></h1><p class="intro">Fable 游戏与视频作品，只留有源码的。</p></div><div class="folio" aria-hidden="true"><span>01 /</span><span>作品</span><span>ARCHIVE</span></div></div></header>
 <main class="frame"><section class="overview" aria-label="收录概览"><p id="snapshot">正在打开目录…</p><div class="stats" id="stats"></div></section>
+<section class="discovery" aria-label="热度排名与效果展示">
+  <section class="feature" aria-labelledby="rank-heading">
+    <p class="eyebrow">01 / RANKING</p>
+    <div class="feature-head"><h2 id="rank-heading">热度排名</h2><label class="rank-filter">按 <select id="rank-metric" aria-label="选择热度指标"><option value="likes">X 点赞</option><option value="githubStars">GitHub 星标</option></select></label></div>
+    <p id="rank-note" class="feature-note"></p>
+    <ol id="rank-list" class="rank-list" aria-live="polite"></ol>
+  </section>
+  <section class="feature" aria-labelledby="showcase-heading">
+    <p class="eyebrow">02 / SHOWCASE</p>
+    <h2 id="showcase-heading">效果展示</h2>
+    <p class="feature-note">看作者演示，或直接试一局。点击后才加载外部内容；无法播放时可打开原站。</p>
+    <div id="showcase-list" class="showcase-list"></div>
+    <p class="feature-note"><a href="#works">浏览完整作品目录 ↓</a></p>
+  </section>
+  <section class="feature preview-panel" id="preview-panel" hidden aria-labelledby="preview-title">
+    <div class="feature-head"><h2 id="preview-title" tabindex="-1"></h2><button type="button" id="preview-close">关闭预览</button></div>
+    <p id="preview-status" class="feature-note" aria-live="polite"></p>
+    <div id="preview-links" class="actions"></div>
+    <div id="preview-media"></div>
+  </section>
+</section>
 <section class="tools" aria-label="查找与管理作品">
 <label class="search"><span>搜作品</span><input id="search" type="search" placeholder="标题、作者、标签、作品编号…" autocomplete="off"></label>
 <div class="facets">
