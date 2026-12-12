@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="归档来自 X 原帖的 AI 收入案例，记录 AI 做什么、谁付钱、收入的时间范围，以及证据口径。">
+<title>AI 赚钱案例 · AI 日报</title>
+<link rel="icon" href="../favicon.svg">
+<style>
+:root{color-scheme:light;--bg:#f7f6f0;--ink:#192c2a;--mute:#526765;--edge:#d6dfd4;--teal:#175a56;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"PingFang SC",sans-serif}
+main{max-width:970px;margin:auto;padding:clamp(18px,5vw,54px)}a{color:#155d57;text-underline-offset:3px}a:focus-visible{outline:2px solid #175a56;outline-offset:3px}
+header{margin:24px 0 26px;border-top:1px solid var(--edge);padding-top:24px}h1{font-size:clamp(34px,7vw,65px);line-height:1.04;letter-spacing:-.035em;margin:8px 0 16px}h2{font-size:22px;line-height:1.3;margin:8px 0 4px}.k{font:700 12px/1.4 system-ui;letter-spacing:.13em;color:var(--teal)}
+p{margin:7px 0 12px}.lead{max-width:620px;color:var(--mute)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:14px}article{min-width:0;background:var(--paper);border:1px solid var(--edge);border-top:4px solid #30766a;padding:18px 20px;border-radius:8px}.meta{font-size:13px;color:var(--mute);overflow-wrap:anywhere}.money{font-size:27px;font-weight:750;margin:10px 0 0}.badge{display:inline-block;font-size:12px;border-radius:4px;padding:2px 6px;color:#2e4b23;background:#e8f0dc;margin:8px 0 1px}.sources{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px}.status{padding:9px 0;color:var(--mute)}.foot{font-size:13px;color:var(--mute);border-top:1px solid var(--edge);margin-top:29px;padding-top:12px}
+</style>
+</head><body><main>
+<nav aria-label="返回"><a href="../">← AI 日报首页</a></nav>
+<header><p class="k">X 原帖 · 付费收入档案</p><h1>AI 赚钱案例</h1><p class="lead">AI 做了哪一步、客户为什么付钱、这笔收入怎么算。按原帖时间倒序收录，保留原币种、期间与证据口径。</p></header>
+<p class="status" id="status" role="status">正在读取案例…</p><section class="grid" id="cases" aria-label="已收录案例"></section>
+<noscript><p>请启用 JavaScript 查看卡片，或打开 <a href="./cases.json">原始归档</a>。</p></noscript>
+<p class="foot">创作者自报不等于独立审计；官网说明能帮助核对产品和收费方式，不证明收入金额。营收不等于利润。<a href="./cases.json">查看归档数据</a></p>
+</main><script>
+'use strict';
+const statusEl=document.getElementById('status'), grid=document.getElementById('cases');
+function put(host,tag,label,cls){const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=label;host.appendChild(e);return e;}
+function href(host,url,caption){try{const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)return;const a=put(host,'a',caption);a.href=u.href;a.rel='noopener noreferrer';}catch{}}
+async function start(){
+  const resp=await fetch('./cases.json',{cache:'no-cache'});if(!resp.ok)throw Error('load');
+  const archive=await resp.json();if(archive.schemaVersion!==1||!Array.isArray(archive.cases))throw Error('schema');
+  const cases=[...archive.cases].sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+  statusEl.textContent=cases.length?'已收录 '+cases.length+' 条 · 最近归档 '+(archive.asOf||'未注明'):'还没有符合证据要求的案例。';
+  for(const c of cases){
+    const article=put(grid,'article','');put(article,'div',c.author+' · '+c.publishedAt,'meta');put(article,'h2',c.title);
+    put(article,'p',c.amount,'money');put(article,'div',c.period,'meta');put(article,'span',c.evidenceLevel,'badge');
+    put(article,'p',c.aiUse);put(article,'p',c.monetization);put(article,'p',c.notes,'meta');
+    const sources=put(article,'div','','sources');href(sources,c.xUrl,'X 原帖 ↗');for(const s of (c.sources||[]))href(sources,s.url,s.label+' ↗');
+    put(article,'p','收录：'+c.addedOn,'meta');
+  }
+}
+start().catch(()=>{statusEl.textContent='暂时无法读取归档，稍后可重试或打开下方归档数据。';});
+</script></body></html>

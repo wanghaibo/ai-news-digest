@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-12",
+  "cases": [
+    {
+      "id": "x-2127825810371518792",
+      "title": "Calories Counter AI：把拍照记食物做成订阅",
+      "author": "Dimitris Kyriakakis（@dimeloper）",
+      "publishedAt": "2026-12-02T02:03:00+08:00",
+      "addedOn": "2026-12-12",
+      "period": "2026 年 11 月 · 单款 App",
+      "amount": "约 €400",
+      "evidenceLevel": "原帖核实 · 金额为开发者自报",
+      "aiUse": "用 Gemini 从餐食照片或文字估算营养数据，也能读营养标签。",
+      "monetization": "App 以订阅解锁条码记录、提高 AI 记录限额。",
+      "notes": "€400 是开发者所报单款应用当月收入，不等于原帖另提的五款应用合计 €236 MRR，也不是利润；金额未独立审计。",
+      "xUrl": "https://x.com/dimeloper/status/2127825810371518792",
+      "sources": [{"label": "开发者产品页", "url": "https://www.dimeloper.com/portfolio/calories-counter-ai/"}]
+    },
+    {
+      "id": "x-2127422801028272148",
+      "title": "ScaleReach：用 AI 把播客长视频做成短片",
+      "author": "Nishant（@Nishanttiwaari）",
+      "publishedAt": "2026-11-30T23:21:36+08:00",
+      "addedOn": "2026-12-12",
+      "period": "2026 年 11 月 · ScaleReach 单项",
+      "amount": "US$16,279",
+      "evidenceLevel": "当月自报 · 另有支付接入旁证",
+      "aiUse": "从长视频转录稿分析和选段，生成短视频，处理字幕与画幅。",
+      "monetization": "免费额度试用，向个人和机构销售按用量分档的订阅套餐。",
+      "notes": "数字来自创始人在 X 的单项披露，不含同帖其他项目，不是利润。TrustMRR 接入 Dodo Payments，12 月 12 日页面所示近 30 天约 US$14,884，期间不同，不是对 11 月数字的验证。",
+      "xUrl": "https://x.com/Nishanttiwaari/status/2127422801028272148",
+      "sources": [{"label": "产品定价", "url": "https://www.scalereach.ai/pricing/"}, {"label": "TrustMRR 支付数据", "url": "https://trustmrr.com/startup/scalereach"}]
+    }
+  ]
+}
