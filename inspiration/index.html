@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f4ec">
+<meta name="description" content="一页查看 Claude Fable、GPT‑6.3 Astra 创作作品和有据可查的 AI 收入案例。">
+<title>AI 灵感 · AI 资讯简报</title>
+<link rel="stylesheet" href="./style.css?v=1">
+<script src="../fable/catalog.js" defer></script>
+<script src="./core.js?v=1" defer></script>
+<script src="./app.js?v=1" defer></script>
+</head>
+<body>
+<div class="wrap">
+<header class="mast"><a href="../" class="back">‹ AI 日报</a><span>创作与生意</span></header>
+<main>
+  <header class="hero">
+    <h1>AI 灵感<span>.</span></h1>
+    <p>看看别人用 AI 做出了什么，以及什么已经有人付费。</p>
+    <div class="indexline" id="totals" aria-live="polite">正在读取三个来源…</div>
+  </header>
+  <section class="controls" aria-label="查找灵感">
+    <nav id="filters" aria-label="筛选来源">
+      <button data-section="all" type="button" aria-pressed="true">全部</button>
+      <button data-section="fable" type="button" aria-pressed="false">Fable</button>
+      <button data-section="astra" type="button" aria-pressed="false">Astra</button>
+      <button data-section="earnings" type="button" aria-pressed="false">赚钱案例</button>
+    </nav>
+    <div class="searchrow">
+      <label class="search" for="query"><span aria-hidden="true">⌕</span><input id="query" type="search" autocomplete="off" placeholder="搜作品、作者或方向" aria-label="搜作品、作者或方向"></label>
+      <label class="code" id="code-label"><input id="code-only" type="checkbox"> 只看有源码</label>
+    </div>
+  </section>
+  <p id="status" class="status" role="status"></p>
+  <div id="results"></div>
+  <button type="button" id="more" hidden>显示更多</button>
+  <noscript>这个汇总页需要 JavaScript。也可直接访问 <a href="../fable/">Fable 作品库</a>和<a href="../ai-earnings/">AI 赚钱案例</a>。</noscript>
+</main>
+<footer><span>作品：链接至原作者，不托管源码或视频。</span><span>收入：区分自报、支付验证与利润，不做收益承诺。</span></footer>
+</div>
+</body>
+</html>

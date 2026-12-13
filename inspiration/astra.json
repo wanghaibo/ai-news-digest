@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-13",
+  "items": [
+    {
+      "id": "github:joji228/skyglide",
+      "name": "SkyGlide",
+      "author": "SouvHD / Joji228",
+      "published": "2026-12-12（作者帖日期）",
+      "role": "作者称 Codex + GPT-6.3 Astra High，首轮后继续找作者修订；Three.js/TS 翼装峡谷飞行",
+      "original": "https://www.reddit.com/r/aigamedev/comments/1yj33iq/check_this_game_astra_63_created_in_a_couple_of/",
+      "demo": "https://joji228.github.io/SkyGlide/",
+      "code": "https://github.com/Joji228/SkyGlide",
+      "prompt": "https://www.reddit.com/r/aigamedev/comments/1yj33iq/comment/19u12vbe92t40/",
+      "addedOn": "2026-12-13"
+    },
+    {
+      "id": "github:banipest/deepseek-chan-3d",
+      "name": "DeepSeek-chan 3D",
+      "author": "banipest / Reddit banips",
+      "published": "2026-12-13（作者帖索引日期）",
+      "role": "作者 README 确认用 Astra 做 Blender Python 程序化建模、骨骼和 Three.js 浏览器交互；MIT 文档列明代码和自生资产，三方各自许可",
+      "original": "https://www.reddit.com/r/DeepSeek/comments/1yjbrp9/deepseekchan_3d_by_gpt63_astra_100_blender_bpy/",
+      "demo": "https://banipest.github.io/deepseek-chan-3d/",
+      "code": "https://github.com/banipest/deepseek-chan-3d",
+      "addedOn": "2026-12-13"
+    },
+    {
+      "id": "kingy:mothlight",
+      "name": "Mothlight",
+      "author": "Curtis Pyke / Kingy Labs",
+      "published": "2026-12-11",
+      "role": "同一 prompt 的三次 Codex High 构建，计为一个作品；作者发布了三个单 HTML 版本与测试，前后测试差异有说明，未独立跑",
+      "original": "https://kingy.ai/blog/gpt-6-3-astra-game-development-test/",
+      "demo": "https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight",
+      "code": "https://kingy.ai/wp-content/uploads/astra-mothlight-20261211-e05cd5c3e6/evidence.zip",
+      "prompt": "https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#the-assignment-and-setup",
+      "addedOn": "2026-12-13"
+    },
+    {
+      "id": "openai:abyss",
+      "name": "Abyss",
+      "author": "Peter Vidani / OpenAI",
+      "published": null,
+      "role": "官方标注 Astra；把水母互动扩展为珊瑚礁生态，含过程式 3D、物理漂动和动物行为",
+      "original": "https://developers.openai.com/showcase/abyss",
+      "demo": "https://abyss-reef.openai.chatgpt.site",
+      "code": null,
+      "prompt": "https://developers.openai.com/showcase/abyss",
+      "addedOn": "2026-12-13"
+    },
+    {
+      "id": "openai:the-bell-pond",
+      "name": "The Bell Pond",
+      "author": "Thomas Guilcher-Trouche / OpenAI",
+      "published": null,
+      "role": "官方标注 Astra 搭镜面反射解谜、池塘空间与渐进难度；Godot",
+      "original": "https://developers.openai.com/showcase/the-bell-pond",
+      "demo": "https://sun-garden-solstice-remix.openai.chatgpt.site",
+      "code": null,
+      "prompt": "https://developers.openai.com/showcase/the-bell-pond",
+      "addedOn": "2026-12-13"
+    },
+    {
+      "id": "openai:strata",
+      "name": "Strata",
+      "author": "Thomas Ricouard / OpenAI",
+      "published": null,
+      "role": "官方标注 Astra 制作浏览器 3D 场景和一镜到底成片，从质子拉远到数据中心；不是原生视频输出证明",
+      "original": "https://developers.openai.com/showcase/strata",
+      "demo": "https://developers.openai.com/showcase/strata",
+      "code": null,
+      "prompt": "https://developers.openai.com/showcase/strata",
+      "addedOn": "2026-12-13"
+    }
+  ]
+}
