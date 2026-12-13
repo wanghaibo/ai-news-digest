@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "cases": [
+    {
+      "id": "x-2131323995593261451",
+      "title": "Reachlee：把社媒自动回复做成分层订阅",
+      "author": "Tushar Kapil（@TusharKapil003）",
+      "publishedAt": "2026-12-11T17:43:33+08:00",
+      "addedOn": "2026-12-13",
+      "period": "截至 12 月 13 日公开快照的过去 30 天",
+      "amount": "US$2,484",
+      "evidenceLevel": "TrustMRR 通过 DodoPayment API 验证 · X 原帖直读受限",
+      "aiUse": "AI 按商家提供的知识库回复 Instagram 和 Facebook 评论、私信，基础关键词/事件触发规则与 AI 问答分开。",
+      "monetization": "官网有免费入门和订阅；Growth $14/月，含每月 1,000 条 AI 回复。",
+      "notes": "US$2,484 是公开支付面板的过去 30 天产品总收入，不是利润或 AI 套餐单独收入。X 帖按公开索引定位到创始人的 MRR 更新；MRR 不用来替代实际收款。核验截止北京时间 2026-12-13 17:03。",
+      "xUrl": "https://x.com/TusharKapil003/status/2131323995593261451",
+      "sources": [
+        {
+          "label": "TrustMRR 公开支付数据",
+          "url": "https://trustmrr.com/startup/reachlee"
+        },
+        {
+          "label": "Reachlee 官方定价",
+          "url": "https://www.reachlee.co/pricing/"
+        },
+        {
+          "label": "Reachlee 官方功能说明",
+          "url": "https://www.reachlee.co/about/"
+        }
+      ]
+    },
     {
       "id": "x-2127825810371518792",
       "title": "Calories Counter AI：把拍照记食物做成订阅",
@@ -15,7 +43,12 @@
       "monetization": "App 以订阅解锁条码记录、提高 AI 记录限额。",
       "notes": "€400 是开发者所报单款应用当月收入，不等于原帖另提的五款应用合计 €236 MRR，也不是利润；金额未独立审计。",
       "xUrl": "https://x.com/dimeloper/status/2127825810371518792",
-      "sources": [{"label": "开发者产品页", "url": "https://www.dimeloper.com/portfolio/calories-counter-ai/"}]
+      "sources": [
+        {
+          "label": "开发者产品页",
+          "url": "https://www.dimeloper.com/portfolio/calories-counter-ai/"
+        }
+      ]
     },
     {
       "id": "x-2127422801028272148",
@@ -30,7 +63,16 @@
       "monetization": "免费额度试用，向个人和机构销售按用量分档的订阅套餐。",
       "notes": "数字来自创始人在 X 的单项披露，不含同帖其他项目，不是利润。TrustMRR 接入 Dodo Payments，12 月 12 日页面所示近 30 天约 US$14,884，期间不同，不是对 11 月数字的验证。",
       "xUrl": "https://x.com/Nishanttiwaari/status/2127422801028272148",
-      "sources": [{"label": "产品定价", "url": "https://www.scalereach.ai/pricing/"}, {"label": "TrustMRR 支付数据", "url": "https://trustmrr.com/startup/scalereach"}]
+      "sources": [
+        {
+          "label": "产品定价",
+          "url": "https://www.scalereach.ai/pricing/"
+        },
+        {
+          "label": "TrustMRR 支付数据",
+          "url": "https://trustmrr.com/startup/scalereach"
+        }
+      ]
     }
   ]
 }
