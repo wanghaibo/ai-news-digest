@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -72,6 +72,41 @@
       "code": null,
       "prompt": "https://developers.openai.com/showcase/strata",
       "addedOn": "2026-12-13"
+    },
+    {
+      "id": "github:simonw/zero-likes",
+      "name": "Zero Likes",
+      "author": "Simon Willison",
+      "published": "2026-12-13（作者文章）",
+      "role": "GPT‑6.3 Astra Ultra 先生成静态分镜，再写 C++ 动画引擎把部件动起来，用 Python、Node 合成音频和字幕。原作者给出代码；不是原生视频模型一次输出。",
+      "original": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#2d-animated-ai-mega-slop",
+      "demo": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "code": "https://github.com/simonw/zero-likes",
+      "prompt": "https://github.com/simonw/zero-likes/blob/main/Zero-Likes-prompts.md",
+      "addedOn": "2026-12-14"
+    },
+    {
+      "id": "github:simonw/battledrones#51",
+      "name": "Battle Drones · Afterglow 改版",
+      "author": "Simon Willison",
+      "published": "2026-12-13（作者文章）",
+      "role": "原游戏主要由 Claude Opus 5.5 制作；Astra 在独立分支加了街机模式、战场图形和指令交互。链接的是该次未合入主线的改版，不把整款游戏算成 Astra 从零做的。",
+      "original": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#game-projects-come-with-a-clear-aesthetic",
+      "demo": "https://d98c2ba2-battledrones.simonw.workers.dev/",
+      "code": "https://github.com/simonw/battledrones/pull/51/files",
+      "prompt": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/#game-projects-come-with-a-clear-aesthetic",
+      "addedOn": "2026-12-14"
+    },
+    {
+      "id": "spawn:mattshumer/aftershock",
+      "name": "Aftershock",
+      "author": "Matt Shumer",
+      "published": "2026-12-12（作者 X 首帖，北京时间）",
+      "role": "作者说明初版由 GPT‑6.3 Astra 搭建，并继续迭代；Spawn 上有可玩的 3D 物理游戏。未定位到作者公开源码，作为展示收录。",
+      "original": "https://somethingbig.ai/gpt-6-3-review",
+      "demo": "https://www.spawn.co/@mattshumer/aftershock",
+      "code": null,
+      "addedOn": "2026-12-14"
     }
   ]
 }
