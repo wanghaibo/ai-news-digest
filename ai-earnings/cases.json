@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "cases": [
+    {
+      "id": "x-2131518646862094774",
+      "title": "Joshua 的 AI 圣诞电影礼物：先看海报，再一次性买成片",
+      "author": "Joshua（@joshiii999）",
+      "publishedAt": "2026-12-12T06:37:01+08:00",
+      "addedOn": "2026-12-14",
+      "period": "截至 12 月 14 日检查时的比赛累计收入",
+      "amount": "US$428,685",
+      "evidenceLevel": "Ship or Die 主办方榜单收入快照 · X 原帖直读受限",
+      "aiUse": "买家上传照片并讲故事，生成角色形象、预览海报和个性化动画短片。公开报道将该参赛者的产品关联至 Unser Weihnachtsfilm。",
+      "monetization": "产品官网提供免费海报预览，按短片长度一次性收费，核验时标价 €39.90–€59.90，另有可选加购。",
+      "notes": "US$428,685 是主办方列给参赛者 Joshua 的比赛累计收入，不是利润、奖金或网站独立审计收入。榜单未写产品名，产品关联来自公开报道并与产品官网标识交叉核对；不把榜单金额归为该域名独占收入。创始人 X 早期自报金额与今天榜单快照分开。",
+      "xUrl": "https://x.com/joshiii999/status/2131518646862094774",
+      "sources": [
+        {
+          "label": "主办方收入榜单",
+          "url": "https://www.ship-or-die.com/100k-hackathon/leaderboard"
+        },
+        {
+          "label": "产品流程与价格",
+          "url": "https://www.unser-weihnachtsfilm.de/"
+        },
+        {
+          "label": "公开报道及原帖出处",
+          "url": "https://aipaidme.com/stories/ai-christmas-movie-gift-unser-weihnachtsfilm-joshua-364480-contest-revenue/"
+        }
+      ]
+    },
     {
       "id": "x-2131323995593261451",
       "title": "Reachlee：把社媒自动回复做成分层订阅",
