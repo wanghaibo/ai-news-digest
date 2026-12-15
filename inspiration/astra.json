@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -107,6 +107,42 @@
       "demo": "https://www.spawn.co/@mattshumer/aftershock",
       "code": null,
       "addedOn": "2026-12-14"
+    },
+    {
+      "id": "github:irfandemir00/ferrari-f355-spider",
+      "name": "Ferrari F355 Spider · 3D Studio",
+      "author": "irfandemir00",
+      "published": "首次公开日期未核实",
+      "role": "作者在仓库标注用 GPT‑6.3 Astra 制作。Three.js 程序化车身和内饰，可切换驾驶舱视角、车漆及车灯，能打包成单个 HTML。",
+      "original": "https://github.com/irfandemir00/ferrari-f355-spider#readme",
+      "demo": "https://irfandemir00.github.io/ferrari-f355-spider/",
+      "code": "https://github.com/irfandemir00/ferrari-f355-spider",
+      "prompt": null,
+      "addedOn": "2026-12-15"
+    },
+    {
+      "id": "openai:afterlight",
+      "name": "Afterlight",
+      "author": "Thomas Ricouard（OpenAI）",
+      "published": "2026-12-13（作者文章）",
+      "role": "Astra Persistent 构建废弃泳池场景、C++ 光线追踪预烘焙和浏览器 GLSL 着色器；试玩可按 G 切换反弹光。官方提供的是整理过的起始提示词与过程，不是完整原始对话；公开源码未核实。",
+      "original": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "demo": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "code": null,
+      "prompt": "https://developers.openai.com/showcase/afterlight",
+      "addedOn": "2026-12-15"
+    },
+    {
+      "id": "openai:metro-paris",
+      "name": "Métro Paris",
+      "author": "Thomas Ricouard（OpenAI）",
+      "published": "首发日期未核实（官方展示）",
+      "role": "官方标注用 GPT‑6.3 Astra 制作浏览器巴黎地铁模拟器：可选 16 条线，在地图中上车或进驾驶舱，电机声随加速与制动变化。官方提供起始提示词，公开源码未核实。",
+      "original": "https://developers.openai.com/showcase/metro-paris",
+      "demo": "https://metro-paris-simulator.openai.chatgpt.site/",
+      "code": null,
+      "prompt": "https://developers.openai.com/showcase/metro-paris",
+      "addedOn": "2026-12-15"
     }
   ]
 }
