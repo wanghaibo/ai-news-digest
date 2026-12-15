@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "cases": [
+    {
+      "id": "x-2129457056990265831",
+      "title": "ReelDrop：从视频生成 Instagram 文案和轮播图",
+      "author": "Piyush Sachdeva（@techie_piyush）",
+      "publishedAt": "2026-12-06T14:05:00+08:00",
+      "addedOn": "2026-12-15",
+      "period": "截至 12 月 15 日核验时的累计营收",
+      "amount": "US$3,724",
+      "evidenceLevel": "TrustMRR 通过 Stripe API 核验；X 原帖直读受限，经公开镜像核对自报",
+      "aiUse": "AI 根据上传的视频拟写社媒文案，也可将一个想法生成轮播图。排期和评论触发私信是同一产品的非 AI 功能。",
+      "monetization": "官网采用免费版加付费分层；核验时 Influencer 月付 US$9.99，Creator 月付 US$29，另有年付和一次性选项。",
+      "notes": "作者 12 月 6 日原帖自报距 US$1,000 MRR 还差 US$136。TrustMRR 12 月 15 日快照为累计收入 US$3,724，另列 US$944 MRR。营收与 MRR 不同，不能归为 AI 功能单独收入，也不是利润。",
+      "xUrl": "https://x.com/techie_piyush/status/2129457056990265831",
+      "sources": [
+        {
+          "label": "Stripe 验证的营收记录",
+          "url": "https://trustmrr.com/startup/reeldrop"
+        },
+        {
+          "label": "产品功能与实际定价",
+          "url": "https://www.reeldrop.io/"
+        },
+        {
+          "label": "作者原帖公开镜像",
+          "url": "https://www.xitter.cf/techie_piyush/status/2129457056990265831"
+        }
+      ]
+    },
     {
       "id": "x-2131518646862094774",
       "title": "Joshua 的 AI 圣诞电影礼物：先看海报，再一次性买成片",
