@@ -2,6 +2,819 @@
   "schemaVersion": 1,
   "digests": [
     {
+      "date": "2026-12-15",
+      "title": "AI Builders Digest — 2026-12-15",
+      "summary": "DeepSeek Flash 新版用并行工具调用减少等待；ChatGPT 合并 Chat/Work 入口；播客拆解合成训练数据和奖励捷径。",
+      "retrievedAt": "2026-12-15T09:07:00Z",
+      "timezone": "Asia/Shanghai",
+      "sourceNotes": "北京时间 17:07 截稿。X 固定样本 18 个账号、36 条帖子，快照截至 14:35；补查至截稿的公开索引，并按编程 Agent、开源推理与独立应用三路反查，未加入缺少精确原帖或可核验内容的条目。入选项目为账号动态精选，热度未核实。未找到可同时核对日期、正文和直链的当日公众号原文。",
+      "githubHistory": {
+        "priorTrackedDays": 66,
+        "newLabel": "首次收录于本日报",
+        "note": "历史快照和历期日报共有 66 个非连续观测日（2026-09-05 至 2026-12-14）。首次收录不等于首次上榜。历次日期：2026-09-05、2026-09-06、2026-09-09、2026-09-10、2026-09-11、2026-09-12、2026-10-04、2026-10-05、2026-10-07、2026-10-08、2026-10-09、2026-10-10、2026-10-11、2026-10-12、2026-10-13、2026-10-14、2026-10-15、2026-10-16、2026-10-17、2026-10-18、2026-10-19、2026-10-20、2026-10-21、2026-10-22、2026-10-23、2026-10-24、2026-10-26、2026-10-31、2026-11-04、2026-11-06、2026-11-07、2026-11-08、2026-11-10、2026-11-11、2026-11-12、2026-11-13、2026-11-15、2026-11-16、2026-11-17、2026-11-18、2026-11-19、2026-11-20、2026-11-21、2026-11-22、2026-11-23、2026-11-24、2026-11-25、2026-11-26、2026-11-27、2026-11-28、2026-11-29、2026-11-30、2026-12-01、2026-12-02、2026-12-03、2026-12-04、2026-12-05、2026-12-06、2026-12-07、2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12、2026-12-13、2026-12-14。"
+      },
+      "githubRankingNote": "当日 GitHub Trending Daily 全语言、Python 和 Jupyter Notebook 三榜合并去重，各组按当页增星排序，不是全站排名。",
+      "contentStats": {
+        "xAuthors": 4,
+        "xOfficialAccounts": 2,
+        "xAccounts": 6,
+        "xPosts": 6,
+        "xItems": 6,
+        "podcastEpisodes": 1,
+        "officialArticles": 3,
+        "wechatArticles": 0,
+        "githubProjects": 27,
+        "githubFirstIncluded": 2,
+        "githubReturningInTrackedHistory": 25,
+        "totalItems": 37
+      },
+      "items": [
+        {
+          "title": "Josh Woodward · X 原帖",
+          "source": "X / Josh Woodward",
+          "category": "产品发布",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326",
+          "publishedAt": "2026-12-14T17:00:18Z",
+          "sourceType": "x",
+          "authorName": "Josh Woodward",
+          "authorBackground": "Google 副总裁，负责 Gemini App 等产品",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/joshwoodward/status/2132521071551402326",
+              "publishedAt": "2026-12-14T17:00:18Z"
+            }
+          ],
+          "summary": "Gemini 把日常问答和后台代办放到一条持续对话里，首批面向美国、加拿大、澳大利亚和韩国免费开放，原有聊天入口继续保留。"
+        },
+        {
+          "title": "Claude · X 原帖",
+          "source": "X / Claude",
+          "category": "产品发布",
+          "url": "https://x.com/claudeai/status/2132534213522149429",
+          "publishedAt": "2026-12-14T17:52:31Z",
+          "sourceType": "x",
+          "authorName": "Claude",
+          "authorBackground": "Anthropic 的 Claude 官方账号",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/claudeai/status/2132534213522149429",
+              "publishedAt": "2026-12-14T17:52:31Z"
+            }
+          ],
+          "summary": "Claude 开始在 iOS 和 Android 上测试自定义主屏小组件。用户描述想看的信息，Claude 据此制作组件，还可以从已连接的应用取数并更新。"
+        },
+        {
+          "title": "Google Labs · X 原帖",
+          "source": "X / Google Labs",
+          "category": "技术实践",
+          "url": "https://x.com/GoogleLabs/status/2132556447838007673",
+          "publishedAt": "2026-12-14T19:20:52Z",
+          "sourceType": "x",
+          "authorName": "Google Labs",
+          "authorBackground": "Google 的实验产品团队",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/GoogleLabs/status/2132556447838007673",
+              "publishedAt": "2026-12-14T19:20:52Z"
+            }
+          ],
+          "summary": "Google Labs 展示了游戏工作室 ustwo 用 Pillowfort 制作《Hoard》的工作过程。官方展示页提供作品试玩与改版入口。这是与专业工作室合作的案例，不是独立的生成质量评测。"
+        },
+        {
+          "title": "Peter Yang · X 原帖",
+          "source": "X / Peter Yang",
+          "category": "技术实践",
+          "url": "https://x.com/petergyang/status/2132709803478905193",
+          "publishedAt": "2026-12-15T05:30:15Z",
+          "sourceType": "x",
+          "authorName": "Peter Yang",
+          "authorBackground": "AI 教程作者及《Behind the Craft》访谈主持人",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/petergyang/status/2132709803478905193",
+              "publishedAt": "2026-12-15T05:30:15Z"
+            }
+          ],
+          "summary": "他用 Skydive 打了几局《星际争霸 II》：自报能打赢简单电脑，对中等难度没把握，对困难电脑失败。他看到的差异是资源和生产管理相对好，单位微操较弱。只是个人试玩，未公布标准测试。"
+        },
+        {
+          "title": "Aaron Levie · X 原帖",
+          "source": "X / Aaron Levie",
+          "category": "观点洞察",
+          "url": "https://x.com/levie/status/2132709049334734938",
+          "publishedAt": "2026-12-15T05:27:15Z",
+          "sourceType": "x",
+          "authorName": "Aaron Levie",
+          "authorBackground": "Box 联合创始人兼 CEO",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/levie/status/2132709049334734938",
+              "publishedAt": "2026-12-15T05:27:15Z"
+            }
+          ],
+          "summary": "他提出，若 AI 让数字产出大幅加速，企业单靠产出本身就更难维持优势；用户网络、信任、专有数据以及监管和知识产权经验或更难复制。帖中的 100 倍是分析前提，不是实测。"
+        },
+        {
+          "title": "Thibault Sottiaux · X 原帖",
+          "source": "X / Thibault Sottiaux",
+          "category": "产品发布",
+          "url": "https://x.com/thsottiaux/status/2132558049995010532",
+          "publishedAt": "2026-12-14T19:27:14Z",
+          "sourceType": "x",
+          "authorName": "Thibault Sottiaux",
+          "authorBackground": "OpenAI Codex 与 ChatGPT 团队成员",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/thsottiaux/status/2132558049995010532",
+              "publishedAt": "2026-12-14T19:27:14Z"
+            }
+          ],
+          "summary": "他补充 Skydive 的首批可用范围：从 macOS 开始，Windows 稍后；先面向 Pro 和 Business 100，并计划在假期给部分 Plus 用户开放。以作者当时披露为准，不代表全量开放。"
+        },
+        {
+          "title": "合成训练数据，关键不是凭空编出更多题",
+          "originalTitle": "What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+          "sourceName": "Unsupervised Learning · Ep. 99",
+          "source": "播客 / Unsupervised Learning",
+          "sourceType": "podcast",
+          "category": "观点洞察",
+          "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+          "publishedAt": "2026-12-14T13:55:09Z",
+          "authorBackground": "Ari Morcos 是 DatologyAI 联合创始人兼 CEO，曾从事神经科学实验；Jacob Effron 是 Redpoint 投资人和节目主持人。",
+          "summary": "Ari Morcos 区分两类合成数据：让教师模型凭空生成，可能把错误一并蒸馏；用有信息量的真实样本作底，再转换成问答，信息仍来自原样本，不要求生成器比训练对象更强。做强化学习时也要检查环境：成绩上涨，可能只是模型发现了奖励规则里的捷径。",
+          "detail": "15:40–17:41 举例把失败收购的报道转成多种阅读题；25:41–27:17 讲猴子利用屏幕亮度差完成实验。这是嘉宾对训练数据和评估的经验判断，不是比较两种方案的统一实测结论。"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 新版减少工具串行等待",
+          "originalTitle": "DeepSeek-V4.1-Flash-1214 Release",
+          "sourceName": "DeepSeek API Docs",
+          "source": "DeepSeek API Docs",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "summary": "DeepSeek 更新 Web、App 和 API 的 V4.1 Flash，现有 API 调用方式不变。厂商把接近输出长度下的端到端提速归因于并行工具调用减少轮次和等待，并在自报 Terminal-Bench 4.1 中给出 39.2→61.1。",
+          "detail": "Terminal-Bench 成绩与端到端耗时是两回事，不是每秒生成更多 token 的承诺。厂商说最新版编码 Agent 评估使用 Claude Code；真实收益会受工作流中可并行步骤影响。模型与代码以 MIT 许可发布。",
+          "sourceType": "blog",
+          "category": "产品发布",
+          "publishedAt": "2026-12-14",
+          "additionalSources": [
+            {
+              "label": "模型卡、权重与技术对比",
+              "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT 合并 Chat/Work 入口，Mac 将支持 Skydive",
+          "originalTitle": "ChatGPT Release Notes",
+          "sourceName": "OpenAI",
+          "source": "OpenAI",
+          "url": "https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "summary": "OpenAI 将 Chat 和 Work 合成一个入口，公布 Medium 及以上可使用云文件和浏览器能力。ChatGPT 与 Codex 共用使用额度，Instant 文字聊天达到该额度后仍不限。Skydive 则是单独公布的 Mac 屏幕操作能力，可以指导用户或在授权范围操作。",
+          "detail": "合并在 Plus、Pro、Business 分批推出，Enterprise 以有角色控制的测试形式提供；Codex 桌面体验仍独立。不把 ChatGPT 与 Codex 的规则延伸到 Dot，也不要把入口合并和 Skydive 的可用范围当成一回事。",
+          "sourceType": "blog",
+          "category": "产品发布",
+          "publishedAt": "2026-12-14",
+          "additionalSources": [
+            {
+              "label": "Skydive 官方介绍",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ]
+        },
+        {
+          "title": "第三方检测可以给 Agent 工具调用提供风险信号",
+          "originalTitle": "re:Invent 2026 recap: Control AI costs and govern agent fleets with Amazon Bedrock AgentCore and Strands",
+          "sourceName": "AWS Machine Learning Blog",
+          "source": "AWS Machine Learning Blog",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+          "summary": "AWS 在 re:Invent 复盘中说明 AgentCore 如何接入第三方检测：检测器可看提示词、输出及工具调用，提供风险信号，最后允许或拒绝工具调用的仍是 AgentCore Policy。这样可以换检测器而保留执行规则。",
+          "detail": "这是大会能力回顾，不把回顾日期当作功能首次上线。可检测不代表能发现每一种风险，也不代表策略一定阻断业务副作用。",
+          "sourceType": "blog",
+          "category": "产品发布",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "category": "开源项目",
+          "source": "GitHub / heygen-com/hyperframes",
+          "sourceType": "github",
+          "summary": "将视频编排写成 HTML，再渲染为 MP4；可以剪已有素材，也可让 Codex 或 Claude Code 修改构图。适合用版本控制管理可复用的版式和动效，而不是每条从空白时间轴开始。",
+          "language": "TypeScript",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 1514,
+          "priorAppearanceDates": [],
+          "priorAppearanceCount": 0,
+          "isNew": true,
+          "githubStatus": "new",
+          "firstIncludedAt": "2026-12-15"
+        },
+        {
+          "title": "Jakeschincariol/youtube-agent-skill",
+          "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+          "category": "开源项目",
+          "source": "GitHub / Jakeschincariol/youtube-agent-skill",
+          "sourceType": "github",
+          "summary": "将 YouTube 创作拆成 11 个 Claude Skills，例如用脚本模板生成开场、从字幕整理剪辑决策、用留存数据找观众离开的片段。能把策划和复盘放进同一个工作流；仓库没有证明使用后能提升播放量。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 175,
+          "priorAppearanceDates": [],
+          "priorAppearanceCount": 0,
+          "isNew": true,
+          "githubStatus": "new",
+          "firstIncludedAt": "2026-12-15"
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "category": "开源项目",
+          "source": "GitHub / mksglu/context-mode",
+          "sourceType": "github",
+          "summary": "在本地索引大块工具输出，让编程 Agent 按需检索。",
+          "language": "JavaScript",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 1527,
+          "priorAppearanceDates": [
+            "2026-10-11",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-12-10",
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 11,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "category": "开源项目",
+          "source": "GitHub / NousResearch/hermes-agent",
+          "sourceType": "github",
+          "summary": "带持久记忆和多平台入口的 Agent。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 671,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-06",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 3,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "category": "开源项目",
+          "source": "GitHub / AlexsJones/llmfit",
+          "sourceType": "github",
+          "summary": "用内存、显存和硬件规格估算哪些模型与量化可以部署。",
+          "language": "Rust",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 547,
+          "priorAppearanceDates": [
+            "2026-09-11",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 2,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "category": "开源项目",
+          "source": "GitHub / shiyu-coder/Kronos",
+          "sourceType": "github",
+          "summary": "面向金融时间序列的预训练模型。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 321,
+          "priorAppearanceDates": [
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-11-04",
+            "2026-12-10",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 7,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "google-research/harness2",
+          "url": "https://github.com/google-research/harness2",
+          "category": "开源项目",
+          "source": "GitHub / google-research/harness2",
+          "sourceType": "github",
+          "summary": "Harness² 不更新模型权重，而是让系统先提出多组提示、工具或编排改动，在同一任务上试跑，再根据行为差异组合出新配置。跨任务还会保留采纳的配置和有证据支持的经验。它提供并行与串行试验模式；复现实验时要隔开公开评分标准，避免把读到答案误当成配置改进。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 310,
+          "priorAppearanceDates": [
+            "2026-12-12"
+          ],
+          "priorAppearanceCount": 1,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "category": "开源项目",
+          "source": "GitHub / MervinPraison/PraisonAI",
+          "sourceType": "github",
+          "summary": "支持多 Agent 协作与本地运行的 Python 工具。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 271,
+          "priorAppearanceDates": [
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 2,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "k2-fsa/OmniVoice",
+          "url": "https://github.com/k2-fsa/OmniVoice",
+          "category": "开源项目",
+          "source": "GitHub / k2-fsa/OmniVoice",
+          "sourceType": "github",
+          "summary": "采用扩散语言模型式架构的多语言 TTS，README 声称覆盖 600 多种语言，并支持参考音频克隆与按属性设计音色。Python API、命令行和 Gradio 界面共用生成能力，还能用拼音／音素修正发音、复用编码后的声音提示；适合把多语言旁白接入批处理流程。项目建议参考音频为 3–10 秒，跨语言克隆可能带入原音频口音，并明确禁止未经授权的声音克隆。 本日报首次收录，非项目今日发布或首次登上 GitHub Trending。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 179,
+          "priorAppearanceDates": [
+            "2026-10-22"
+          ],
+          "priorAppearanceCount": 1,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "Anjok07/ultimatevocalremovergui",
+          "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+          "category": "开源项目",
+          "source": "GitHub / Anjok07/ultimatevocalremovergui",
+          "sourceType": "github",
+          "summary": "用神经网络把音频分离成主唱、伴奏等轨道。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 137,
+          "priorAppearanceDates": [
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 1,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "Shubhamsaboo/awesome-llm-apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "category": "开源项目",
+          "source": "GitHub / Shubhamsaboo/awesome-llm-apps",
+          "sourceType": "github",
+          "summary": "收集开源 Agent、RAG 与技能应用实例。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 134,
+          "priorAppearanceDates": [
+            "2026-10-12",
+            "2026-10-26",
+            "2026-12-05",
+            "2026-12-11",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 5,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "category": "开源项目",
+          "source": "GitHub / openai/skills",
+          "sourceType": "github",
+          "summary": "适配 Codex 的公开技能目录。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 95,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 4,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "earthtojake/text-to-cad",
+          "url": "https://github.com/earthtojake/text-to-cad",
+          "category": "开源项目",
+          "source": "GitHub / earthtojake/text-to-cad",
+          "sourceType": "github",
+          "summary": "为 agent 提供本地三维建模、工程图生成与可制造性检查流程。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 89,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-09",
+            "2026-09-10",
+            "2026-10-04",
+            "2026-10-05",
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-17"
+          ],
+          "priorAppearanceCount": 9,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "microsoft/TokenEconomizer",
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "category": "开源项目",
+          "source": "GitHub / microsoft/TokenEconomizer",
+          "sourceType": "github",
+          "summary": "给现有编码 Agent 加一层经验型成本控制。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 82,
+          "priorAppearanceDates": [
+            "2026-12-13"
+          ],
+          "priorAppearanceCount": 1,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "VectifyAI/PageIndex",
+          "url": "https://github.com/VectifyAI/PageIndex",
+          "category": "开源项目",
+          "source": "GitHub / VectifyAI/PageIndex",
+          "sourceType": "github",
+          "summary": "把长文档组织成树状索引，供模型按章节查证。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 77,
+          "priorAppearanceDates": [
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 1,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "category": "开源项目",
+          "source": "GitHub / openai/openai-cookbook",
+          "sourceType": "github",
+          "summary": "OpenAI API 的示例与实践指南。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 61,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-10-10",
+            "2026-10-23",
+            "2026-10-26",
+            "2026-12-07",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 7,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "anthropics/prompt-eng-interactive-tutorial",
+          "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+          "category": "开源项目",
+          "source": "GitHub / anthropics/prompt-eng-interactive-tutorial",
+          "sourceType": "github",
+          "summary": "分章节练习如何为 Claude 编写与调试提示词。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 59,
+          "priorAppearanceDates": [
+            "2026-11-17",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 3,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "rasbt/LLMs-from-scratch",
+          "url": "https://github.com/rasbt/LLMs-from-scratch",
+          "category": "开源项目",
+          "source": "GitHub / rasbt/LLMs-from-scratch",
+          "sourceType": "github",
+          "summary": "用 PyTorch 手动实现语言模型的配套代码。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 55,
+          "priorAppearanceDates": [
+            "2026-12-05",
+            "2026-12-08",
+            "2026-12-09",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 5,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "lyogavin/airllm",
+          "url": "https://github.com/lyogavin/airllm",
+          "category": "开源项目",
+          "source": "GitHub / lyogavin/airllm",
+          "sourceType": "github",
+          "summary": "面向有限显存的模型分层推理工具。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 50,
+          "priorAppearanceDates": [
+            "2026-09-11",
+            "2026-09-12",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-10-24",
+            "2026-11-10",
+            "2026-11-13",
+            "2026-11-18",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-06",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 31,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "anthropics/claude-cookbooks",
+          "url": "https://github.com/anthropics/claude-cookbooks",
+          "category": "开源项目",
+          "source": "GitHub / anthropics/claude-cookbooks",
+          "sourceType": "github",
+          "summary": "Claude API 常见场景的 Notebook 与示例。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 47,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-06",
+            "2026-09-09",
+            "2026-09-10",
+            "2026-10-04",
+            "2026-10-05",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-20",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-10-26",
+            "2026-10-31",
+            "2026-11-04",
+            "2026-11-10",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-07",
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 35,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "baidu/Unlimited-OCR",
+          "url": "https://github.com/baidu/Unlimited-OCR",
+          "category": "开源项目",
+          "source": "GitHub / baidu/Unlimited-OCR",
+          "sourceType": "github",
+          "summary": "面向长文档一遍解析的 OCR 研究项目。",
+          "language": "Python",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 45,
+          "priorAppearanceDates": [
+            "2026-10-14",
+            "2026-10-24"
+          ],
+          "priorAppearanceCount": 2,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "karpathy/nn-zero-to-hero",
+          "url": "https://github.com/karpathy/nn-zero-to-hero",
+          "category": "开源项目",
+          "source": "GitHub / karpathy/nn-zero-to-hero",
+          "sourceType": "github",
+          "summary": "从神经网络基础到语言模型的课程笔记。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 42,
+          "priorAppearanceDates": [
+            "2026-09-06",
+            "2026-10-10",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-23",
+            "2026-11-04",
+            "2026-11-12",
+            "2026-11-13",
+            "2026-11-18",
+            "2026-12-05",
+            "2026-12-07",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 14,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "anthropics/courses",
+          "url": "https://github.com/anthropics/courses",
+          "category": "开源项目",
+          "source": "GitHub / anthropics/courses",
+          "sourceType": "github",
+          "summary": "Anthropic 的示例课程和练习。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 18,
+          "priorAppearanceDates": [
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 4,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "google-gemini/cookbook",
+          "url": "https://github.com/google-gemini/cookbook",
+          "category": "开源项目",
+          "source": "GitHub / google-gemini/cookbook",
+          "sourceType": "github",
+          "summary": "Gemini API 官方示例与集成指南。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 12,
+          "priorAppearanceDates": [
+            "2026-09-11",
+            "2026-10-15",
+            "2026-10-17",
+            "2026-10-31",
+            "2026-12-06"
+          ],
+          "priorAppearanceCount": 5,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "GoogleCloudPlatform/generative-ai",
+          "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+          "category": "开源项目",
+          "source": "GitHub / GoogleCloudPlatform/generative-ai",
+          "sourceType": "github",
+          "summary": "Gemini 与 Google Cloud 的生成式 AI 样例。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 11,
+          "priorAppearanceDates": [
+            "2026-09-06",
+            "2026-10-23",
+            "2026-10-31",
+            "2026-11-12",
+            "2026-11-13",
+            "2026-11-18",
+            "2026-12-05",
+            "2026-12-13",
+            "2026-12-14"
+          ],
+          "priorAppearanceCount": 9,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "AI4Finance-Foundation/FinGPT",
+          "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+          "category": "开源项目",
+          "source": "GitHub / AI4Finance-Foundation/FinGPT",
+          "sourceType": "github",
+          "summary": "🔄 +12 stars · Jupyter Notebook · 此前 22 个留存日期中出现 2 次（不含今天，非连续天数）· 面向金融领域的开源大语言模型项目。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 5,
+          "priorAppearanceDates": [
+            "2026-10-04",
+            "2026-10-05",
+            "2026-10-21"
+          ],
+          "priorAppearanceCount": 3,
+          "isNew": false,
+          "githubStatus": "returning"
+        },
+        {
+          "title": "mrdbourke/pytorch-deep-learning",
+          "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+          "category": "开源项目",
+          "source": "GitHub / mrdbourke/pytorch-deep-learning",
+          "sourceType": "github",
+          "summary": "PyTorch 深度学习课程材料。",
+          "language": "Jupyter Notebook",
+          "languageObservedAt": "2026-12-15",
+          "starsToday": 5,
+          "priorAppearanceDates": [
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-07",
+            "2026-12-11",
+            "2026-12-13"
+          ],
+          "priorAppearanceCount": 16,
+          "isNew": false,
+          "githubStatus": "returning"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "AI Builders Digest — 2026-12-14",
       "summary": "n8n 修复「主流程停了、子流程还在跑」的问题；另看 Agent 怎样录下网页操作，以及 Linear 对代码产量的判断。",
