@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -143,6 +143,30 @@
       "code": null,
       "prompt": "https://developers.openai.com/showcase/metro-paris",
       "addedOn": "2026-12-15"
+    },
+    {
+      "id": "github:jonghyun-an/ai-game-duel:side-b",
+      "name": "Side B Is Haunted · B면에 귀신이 산다",
+      "author": "Jonghyun An",
+      "published": "2026-12-16（作者发布提交，北京时间）",
+      "role": "作者标注第 2 轮由 Codex / GPT‑6.3 Astra 构建，玩法以随机召唤为核心。 只公开部署产物，未核实原始项目源码或提示词。",
+      "original": "https://github.com/Jonghyun-An/ai-game-duel/commit/dd215f1c9535fac889e1c40a2a559e69705f77ab",
+      "demo": "https://jonghyun-an.github.io/ai-game-duel/side-b/",
+      "code": null,
+      "prompt": null,
+      "addedOn": "2026-12-16"
+    },
+    {
+      "id": "github:jonghyun-an/ai-game-duel:loopurr",
+      "name": "LOOPURR · 루프냥",
+      "author": "Jonghyun An",
+      "published": "2026-12-15（作者发布提交，北京时间；补收）",
+      "role": "作者标注第 1 轮由 Codex / GPT‑6.3 Astra 构建，为浏览器生存割草游戏。可与作者交给 Claude Fable 5.2 的同题作品 TAILBITE 对照，不是正式评测。 只公开部署产物，未核实原始项目源码或提示词。",
+      "original": "https://github.com/Jonghyun-An/ai-game-duel/commit/4be16a336c8f8e0ac5f2fcc7470568f3a0c210ee",
+      "demo": "https://jonghyun-an.github.io/ai-game-duel/loopurr/",
+      "code": null,
+      "prompt": null,
+      "addedOn": "2026-12-16"
     }
   ]
 }
