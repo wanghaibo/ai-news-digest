@@ -2,6 +2,548 @@
   "schemaVersion": 1,
   "digests": [
     {
+      "date": "2026-12-16",
+      "title": "AI Builders Digest — 2026-12-16",
+      "summary": "Anthropic 的 Terraform provider 升级可能悄悄改变删除计划；Claude MCP 调用能接入分布式追踪；Harbor 的长任务评测把检查点前移。",
+      "retrievedAt": "2026-12-16T08:58:00Z",
+      "timezone": "Asia/Shanghai",
+      "sourceNotes": "北京时间 16:58 检索截止。X 固定快照截至 14:26，17 个账号、30 条候选；另补查编程 Agent、开源推理、独立应用公开索引。平台工程另查 Anthropic、Google、xAI 的已知个人账号，以及 OpenAI、Meta、Mistral、DeepSeek、Qwen、NVIDIA 的公开团队或主题线索。Katelyn Lesse、Amin Vahdat、Lianmin Zheng 未核实窗口内合格原帖；Google AI Studio 负责人 Josh Woodward 的 API 更新已纳入。不代表上述每家个人账号都可读，也不是 X 全站热点。未核实当日公众号的日期、正文和直链。",
+      "githubHistory": {
+        "priorTrackedDays": 67,
+        "newLabel": "首次收录于本日报",
+        "note": "已核对 67 个非连续历史观测日（2026-09-05 至 2026-12-15）；首次收录不等于首次登榜。"
+      },
+      "githubRankingNote": "GitHub Trending 全语言与 Python 当日页面合并、去重，分组内按页面当日增星排序；不是全站排行榜。",
+      "contentStats": {
+        "xAuthors": 4,
+        "xOfficialAccounts": 1,
+        "xAccounts": 5,
+        "xPosts": 6,
+        "xItems": 6,
+        "podcastEpisodes": 1,
+        "officialArticles": 2,
+        "wechatArticles": 0,
+        "githubProjects": 14,
+        "githubFirstIncluded": 0,
+        "githubReturningInTrackedHistory": 14,
+        "totalItems": 23
+      },
+      "items": [
+        {
+          "authorName": "Josh Woodward",
+          "authorBackground": "Google Labs、Gemini App 和 AI Studio 副总裁（开发者平台相关）",
+          "title": "Josh Woodward · X 原帖",
+          "source": "X / Josh Woodward",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/joshwoodward/status/2132967719947633087",
+          "publishedAt": "2026-12-15T22:35:07Z",
+          "summary": "介绍 Gemini Decision 2：可向 Gemini API 一次提交文本、音频或 PDF 来做分类或判断，支持 256K 多模态上下文。143 毫秒是他披露的中位数，不是所有场景的端到端延迟。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/joshwoodward/status/2132967719947633087",
+              "publishedAt": "2026-12-15T22:35:07Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Amjad Masad",
+          "authorBackground": "Replit 联合创始人兼 CEO",
+          "title": "Amjad Masad · X 原帖",
+          "source": "X / Amjad Masad",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/amasad/status/2132894608556486732",
+          "publishedAt": "2026-12-15T17:44:36Z",
+          "summary": "称 Replit 用 Missions 优化自己的计费系统：最大客户的计费处理快了 9 倍，数据库写入减少 77%，还用 Lean 验证了计费数学。这是公司自报的内部结果，不是通用基准。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/amasad/status/2132894608556486732",
+              "publishedAt": "2026-12-15T17:44:36Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Peter Yang",
+          "authorBackground": "科技播客 Behind the Craft 主持人，曾在 Roblox 从事分析与工具工作",
+          "title": "Peter Yang · X 原帖",
+          "source": "X / Peter Yang",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/petergyang/status/2132996647269605812",
+          "publishedAt": "2026-12-16T00:30:04Z",
+          "summary": "建议用 AI 做游戏时先做能反复玩的核心循环，再设计升级或解锁等进度反馈。先把小原型交给玩家验证，别在玩法未定时反复打磨画面；他也明确没试玩帖中提及的两个游戏。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/petergyang/status/2132996647269605812",
+              "publishedAt": "2026-12-16T00:30:04Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Claude",
+          "authorBackground": "Anthropic 的 Claude 官方账号",
+          "title": "Claude · X 原帖",
+          "source": "X / Claude",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/claudeai/status/2132962348159676551",
+          "publishedAt": "2026-12-15T22:13:46Z",
+          "summary": "宣布 Salesforce 集成向 Claude Team 和 Enterprise 正式开放；在 Sales 之外加入 Marketing、Revenue Cloud 和 B2B Commerce 的技能。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/claudeai/status/2132962348159676551",
+              "publishedAt": "2026-12-15T22:13:46Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Claude",
+          "authorBackground": "Anthropic 的 Claude 官方账号",
+          "title": "Claude · X 原帖",
+          "source": "X / Claude",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/claudeai/status/2132915468659052919",
+          "publishedAt": "2026-12-15T19:07:30Z",
+          "summary": "Claude Science 并入 Claude，仍支持在用户自己的集群运行任务、迭代分析并复现结果；已有项目、聊天和文件可迁移。独立应用分套餐停用，Enterprise 时间不同。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/claudeai/status/2132915468659052919",
+              "publishedAt": "2026-12-15T19:07:30Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Aaron Levie",
+          "authorBackground": "Box 联合创始人兼 CEO",
+          "title": "Aaron Levie · X 原帖",
+          "source": "X / Aaron Levie",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/levie/status/2133084083085312409",
+          "publishedAt": "2026-12-16T06:17:30Z",
+          "summary": "认为许多现有软件是为人一步步操作而设计，Agent 接入后也继承了这些限制。他预期能把任务并行化的领域会出现面向 Agent 的工具；这是产品判断，不是吞吐实测。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/levie/status/2133084083085312409",
+              "publishedAt": "2026-12-16T06:17:30Z"
+            }
+          ]
+        },
+        {
+          "title": "Agent 跑到一半就能知道哪一步错了：Harbor 的评测设计",
+          "originalTitle": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "source": "Latent Space",
+          "sourceName": "Latent Space",
+          "sourceType": "podcast",
+          "category": "技术实践",
+          "url": "https://latent.space/p/harbor/",
+          "publishedAt": "2026-12-15T21:51:03Z",
+          "authorBackground": "Alex Shaw 是 Terminal-Bench 与 Harbor 的共同建设者、Manifest 联合创始人；他从评测框架的维护实践解释沙箱与任务验证。",
+          "summary": "只在结束时打分，可能等到长任务跑完才发现 Agent 第五分钟就走偏了。Alex Shaw 介绍 Harbor 的两项调整：把同一类任务分发到云沙箱并行跑，并在多步骤任务中按里程碑检查。Harbor 也允许另一个 Agent 扮演用户，逐步给被测 Agent 补充要求，从而评测多轮交互。云端可跑数百次是嘉宾描述的规模，不是跨供应商性能对照；结果仍取决于环境、检查规则和模拟用户。",
+          "detail": "已读官方段落转录。07:57–08:23 讲云沙箱和阶段验证，09:14–09:55 讲模拟用户。简短原话：“We added multi-step tasks.”（Alex Shaw，约 08:11）",
+          "additionalSources": [
+            {
+              "title": "官方时间戳转录",
+              "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a27baf-b0f6-760a-a935-6bf594dc9777.vtt"
+            }
+          ]
+        },
+        {
+          "title": "Terraform 验证没报错，升级 Claude provider 后为什么计划删除资源？",
+          "originalTitle": "Release v0.2.0",
+          "source": "Anthropic / Terraform Provider",
+          "sourceName": "Anthropic 平台工程",
+          "sourceType": "blog",
+          "category": "技术实践",
+          "url": "https://github.com/anthropics/terraform-provider-anthropic/releases/tag/v0.2.0",
+          "publishedAt": "2026-12-15T18:51:45Z",
+          "summary": "Anthropic 的 Terraform provider 0.2.0 把模型 effort、工具权限策略等部分字段从字符串改为对象。直接把旧字符串赋给新字段会报错，但继续拿对象和字符串做相等判断，validate 和 plan 可以正常运行，结果却变成 false。维护者示例里，控制实例数的条件从真变假，count 由 1 变 0，计划因此提出删除资源。",
+          "detail": "这不是生产事故，也不是执行了删除。升级前应排查比较表达式和读取远端状态的下游配置、备份状态并审阅首次 plan；维护者提示 apply 升级后的状态不能直接退回给 0.1.0。",
+          "additionalSources": [
+            {
+              "title": "Claude 平台 12 月 15 日更新",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026"
+            }
+          ]
+        },
+        {
+          "title": "Claude API 的追踪延伸到发给 MCP 服务端的调用",
+          "originalTitle": "Release notes overview · December 15, 2026",
+          "source": "Anthropic / Claude Platform",
+          "sourceName": "Anthropic 平台工程",
+          "sourceType": "blog",
+          "category": "技术实践",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
+          "publishedAt": "2026-12-15",
+          "summary": "Messages API 和 Managed Agents 会为 Claude API 发给 MCP 服务端的请求和通知生成客户端 span，例如初始化、列工具及调用工具。服务端收到的 traceparent 指向这个 span，有了接上自己服务端追踪的上下文。更新补的是出站边界，不会替 MCP 服务端自动采集或导出内部 spans。",
+          "additionalSources": [
+            {
+              "title": "OpenTelemetry 跟踪文档",
+              "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry"
+            }
+          ]
+        },
+        {
+          "title": "heygen-com/hyperframes",
+          "starsToday": 3193,
+          "language": "TypeScript",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "历史窗口内出现 1 次（不含今天，非连续天数）。用 HTML 编排视频，再渲染 MP4，适合用版本控制管理模板。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-12-15",
+          "priorAppearanceCount": 1,
+          "priorAppearanceDates": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "mksglu/context-mode",
+          "starsToday": 968,
+          "language": "JavaScript",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "历史窗口内出现 12 次（不含今天，非连续天数）。把大块工具输出留在本地索引，编程 Agent 按需查询。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-11",
+          "priorAppearanceCount": 12,
+          "priorAppearanceDates": [
+            "2026-10-11",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-12-10",
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "mattpocock/skills",
+          "starsToday": 953,
+          "language": "Shell",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "历史窗口内出现 13 次（不含今天，非连续天数）。把日常软件工程步骤拆成可复用的 Agent 技能。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-05",
+          "priorAppearanceCount": 13,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-06",
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-31",
+            "2026-11-04",
+            "2026-11-07",
+            "2026-11-08",
+            "2026-12-05",
+            "2026-12-06"
+          ]
+        },
+        {
+          "title": "debpalash/VoiceStudio",
+          "starsToday": 726,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "summary": "历史窗口内出现 11 次（不含今天，非连续天数）。本地语音制作工具，支持配音、转录和声音设计。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-11",
+          "priorAppearanceCount": 11,
+          "priorAppearanceDates": [
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19",
+            "2026-10-26",
+            "2026-11-10"
+          ]
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "starsToday": 672,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "历史窗口内出现 4 次（不含今天，非连续天数）。带持久记忆和多平台入口的 Agent。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-05",
+          "priorAppearanceCount": 4,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-06",
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "obra/superpowers",
+          "starsToday": 588,
+          "language": "Shell",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "历史窗口内出现 24 次（不含今天，非连续天数）。把设计、实施、测试和审查组织成 Agent 工作流。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 24,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11",
+            "2026-09-12",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-31",
+            "2026-11-18",
+            "2026-11-19",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04"
+          ]
+        },
+        {
+          "title": "openai/skills",
+          "starsToday": 460,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/openai/skills",
+          "summary": "历史窗口内出现 5 次（不含今天，非连续天数）。面向 Codex 的公开技能目录。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 5,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11",
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "microsoft/markitdown",
+          "starsToday": 274,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/microsoft/markitdown",
+          "summary": "历史窗口内出现 17 次（不含今天，非连续天数）。将文件与办公文档转换为 Markdown。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-08",
+          "priorAppearanceCount": 17,
+          "priorAppearanceDates": [
+            "2026-10-08",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-10"
+          ]
+        },
+        {
+          "title": "openai/plugins",
+          "starsToday": 106,
+          "language": "JavaScript",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/openai/plugins",
+          "summary": "历史窗口内出现 2 次（不含今天，非连续天数）。OpenAI 的 Codex 插件示例。每个插件有独立清单，可附技能、MCP 配置和钩子；可从 Figma、Notion 与 Remotion 等样例对照不同集成的目录结构。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10"
+          ]
+        },
+        {
+          "title": "Anjok07/ultimatevocalremovergui",
+          "starsToday": 105,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+          "summary": "历史窗口内出现 2 次（不含今天，非连续天数）。用神经网络分离主唱、伴奏等音轨。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-12-14",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "shiyu-coder/Kronos",
+          "starsToday": 76,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "summary": "历史窗口内出现 8 次（不含今天，非连续天数）。面向金融时间序列的预训练模型。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-20",
+          "priorAppearanceCount": 8,
+          "priorAppearanceDates": [
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-11-04",
+            "2026-12-10",
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "anthropics/claude-plugins-official",
+          "starsToday": 70,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/anthropics/claude-plugins-official",
+          "summary": "历史窗口内出现 8 次（不含今天，非连续天数）。Anthropic 维护的 Claude Code 插件目录。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-15",
+          "priorAppearanceCount": 8,
+          "priorAppearanceDates": [
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19",
+            "2026-10-20",
+            "2026-11-10",
+            "2026-11-15"
+          ]
+        },
+        {
+          "title": "VectifyAI/PageIndex",
+          "starsToday": 47,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/VectifyAI/PageIndex",
+          "summary": "历史窗口内出现 2 次（不含今天，非连续天数）。为长文档建立树状索引，支持按章节检索。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-12-14",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        },
+        {
+          "title": "MervinPraison/PraisonAI",
+          "starsToday": 23,
+          "language": "Python",
+          "languageObservedAt": "2026-12-16",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "sourceType": "github",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "summary": "历史窗口内出现 3 次（不含今天，非连续天数）。支持多 Agent 协作和本地运行的 Python 工具。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-12-13",
+          "priorAppearanceCount": 3,
+          "priorAppearanceDates": [
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "title": "AI Builders Digest — 2026-12-15",
       "summary": "DeepSeek Flash 新版用并行工具调用减少等待；ChatGPT 合并 Chat/Work 入口；播客拆解合成训练数据和奖励捷径。",
