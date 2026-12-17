@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -167,6 +167,18 @@
       "code": null,
       "prompt": null,
       "addedOn": "2026-12-16"
+    },
+    {
+      "id": "github:bkotrys/advent-of-slop-17-sport-simulation",
+      "name": "Skoki narciarskie 3D · Zakopane",
+      "author": "bkotrys",
+      "published": "2026-12-17（作者源码提交，北京时间）",
+      "role": "作者确认用 Codex / GPT‑6.3 Astra 做 3D 跳台滑雪。可调天气、风和出发台，起跳、空中姿态和落地都影响评分；飞行与风补偿规则作了游戏化简化。封面与山景由 ImageGen 生成，所附提示词仅用于图片，不是整款游戏提示词。",
+      "original": "https://github.com/bkotrys/advent-of-slop-17-sport-simulation/blob/642ee3413aa5e6fee7db8e22b9f0aabcf8ac7161/README.md",
+      "demo": "https://bkotrys.github.io/advent-of-slop-17-sport-simulation/",
+      "code": "https://github.com/bkotrys/advent-of-slop-17-sport-simulation/tree/642ee3413aa5e6fee7db8e22b9f0aabcf8ac7161",
+      "prompt": "https://github.com/bkotrys/advent-of-slop-17-sport-simulation/blob/642ee3413aa5e6fee7db8e22b9f0aabcf8ac7161/artwork.txt",
+      "addedOn": "2026-12-17"
     }
   ]
 }
