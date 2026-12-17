@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-17",
   "cases": [
+    {
+      "id": "x-2130332563155640470",
+      "title": "Stencil AI：把参考图变成纹身师能直接打印的线稿",
+      "author": "Simon Turkovič（@simon_turkovic）",
+      "publishedAt": "2026-12-08T16:03:57Z",
+      "addedOn": "2026-12-17",
+      "period": "12 月 17 日 TrustMRR 快照所示近 30 天营收",
+      "amount": "US$57,838",
+      "evidenceLevel": "TrustMRR 通过 RevenueCat API 核验；X 原帖直读受限，作者与内容由公开报道交叉核对",
+      "aiUse": "把照片、草图或设计转为可打印的纹身转印线稿，提供轮廓和排线等样式；纹身师可自行修改线条并按原尺寸打印。",
+      "monetization": "按月或按年订阅，以每月线稿额度和功能分档；官网 Hobby 档月付 US$14。",
+      "notes": "12 月 8 日创作者发文，自报月收入超过 US$50,000，属于 14 天补查，不是当日原帖。TrustMRR 另列 US$49,199 MRR，两者与近 30 天实际营收口径不同；均不是利润。",
+      "xUrl": "https://x.com/simon_turkovic/status/2130332563155640470",
+      "sources": [
+        {
+          "label": "RevenueCat 核验的营收记录",
+          "url": "https://trustmrr.com/startup/stencil-ai"
+        },
+        {
+          "label": "产品功能与订阅",
+          "url": "https://www.stencilai.app/"
+        },
+        {
+          "label": "原帖链接及作者自报的核验出处",
+          "url": "https://aipaidme.com/stories/tattoo-stencil-app-stencil-ai-simon-turkovic-57558-30-days/"
+        }
+      ]
+    },
     {
       "id": "x-2129457056990265831",
       "title": "ReelDrop：从视频生成 Instagram 文案和轮播图",
