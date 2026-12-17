@@ -2,6 +2,436 @@
   "schemaVersion": 1,
   "digests": [
     {
+      "date": "2026-12-17",
+      "title": "AI Builders Digest — 2026-12-17",
+      "summary": "Kubernetes 1.38 让已运行的 Linux Pod 按需加普通容器；Claude OpenTelemetry 转正，两处查询需迁移。",
+      "sourceNotes": "北京时间 17:05 截稿。X 固定快照截至 14:27，15 个账号、31 条候选；补查编码 Agent、开源推理、独立应用与厂商平台工程公开线索。Josh Woodward 为 Google AI Studio 负责人，收录其产品更新；Katelyn Lesse、Amin Vahdat、Lianmin Zheng 未核实窗口内合格原帖。公开检索不等于任何一家完整时间线或 X 全站热度。未核实同日公众号的直链、日期与正文。",
+      "timezone": "Asia/Shanghai",
+      "retrievedAt": "2026-12-17T09:05:00Z",
+      "githubHistory": {
+        "priorTrackedDays": 68,
+        "newLabel": "首次收录于本日报",
+        "note": "共核对 68 个非连续历史观测日（2026-09-05 至 2026-12-16）；首次收录不等于首次上榜。"
+      },
+      "githubRankingNote": "全语言及 Python 的 GitHub Trending Daily 合并去重，分组按所见当日增星排序。",
+      "contentStats": {
+        "xAuthors": 6,
+        "xOfficialAccounts": 0,
+        "xAccounts": 6,
+        "xPosts": 6,
+        "xItems": 6,
+        "podcastEpisodes": 1,
+        "officialArticles": 2,
+        "wechatArticles": 0,
+        "githubProjects": 11,
+        "githubFirstIncluded": 3,
+        "githubReturningInTrackedHistory": 8,
+        "totalItems": 20
+      },
+      "items": [
+        {
+          "authorName": "Josh Woodward",
+          "authorBackground": "Google Labs、Gemini App 和 AI Studio 副总裁（开发者平台相关）",
+          "title": "Josh Woodward · X 原帖",
+          "source": "X / Josh Woodward",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/joshwoodward/status/2133262953063534669",
+          "publishedAt": "2026-12-16T18:08:16Z",
+          "summary": "介绍 NotebookLM 的沉浸式音频概览：可配置音乐、音效和最多 10 位合成主持，还能指定共同主持、主播与嘉宾等角色。已开始向 Pro 和 Ultra 用户提供，免费套餐分批推出。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/joshwoodward/status/2133262953063534669",
+              "publishedAt": "2026-12-16T18:08:16Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Boris Cherny",
+          "authorBackground": "Anthropic 的 Claude Code 负责人",
+          "title": "Boris Cherny · X 原帖",
+          "source": "X / Boris Cherny",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/bcherny/status/2133385146942529738",
+          "publishedAt": "2026-12-17T02:13:50Z",
+          "summary": "观察到团队有时主动推迟功能开发，等未来模型能更容易完成同一件事。说的是团队里的取舍，不是建议一律等新模型。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/bcherny/status/2133385146942529738",
+              "publishedAt": "2026-12-17T02:13:50Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Thariq Shihipar",
+          "authorBackground": "OpenAI 成员，曾参与 Anthropic Claude Code",
+          "title": "Thariq Shihipar · X 原帖",
+          "source": "X / Thariq Shihipar",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/trq212/status/2133367730829152601",
+          "publishedAt": "2026-12-17T01:04:37Z",
+          "summary": "主张 Agent 应该拓展创作方式，不只是替人生成。举例从作者已有的草图、动作捕捉或剪辑片段出发，用自己熟悉的工具继续制作。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/trq212/status/2133367730829152601",
+              "publishedAt": "2026-12-17T01:04:37Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Amjad Masad",
+          "authorBackground": "Replit 联合创始人兼 CEO",
+          "title": "Amjad Masad · X 原帖",
+          "source": "X / Amjad Masad",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/amasad/status/2133238550019653859",
+          "publishedAt": "2026-12-16T16:31:18Z",
+          "summary": "宣布 Cline 团队加入 Replit，并把专业开发者和企业里的其他软件创作者放到同一工作空间作为方向。Cline 的官方说明另确认源码和文档仍在 GitHub，新账号注册已关闭。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/amasad/status/2133238550019653859",
+              "publishedAt": "2026-12-16T16:31:18Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Guillermo Rauch",
+          "authorBackground": "Vercel 创始人兼 CEO",
+          "title": "Guillermo Rauch · X 原帖",
+          "source": "X / Guillermo Rauch",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/rauchg/status/2133314906212745528",
+          "publishedAt": "2026-12-16T21:34:43Z",
+          "summary": "分享 Vercel 查出 Linux 内核问题、修补并提交上游的工程文章。优化的是构建缓存初始化，不是所有构建提速 99%；Vercel 报告构建初始化平均少约 2.3 秒。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/rauchg/status/2133314906212745528",
+              "publishedAt": "2026-12-16T21:34:43Z"
+            }
+          ]
+        },
+        {
+          "authorName": "Garry Tan",
+          "authorBackground": "Y Combinator 总裁兼 CEO",
+          "title": "Garry Tan · X 原帖",
+          "source": "X / Garry Tan",
+          "category": "技术实践",
+          "sourceType": "x",
+          "url": "https://x.com/garrytan/status/2133334907284070621",
+          "publishedAt": "2026-12-16T22:54:11Z",
+          "summary": "分享把 Gemini Decision 2 接到自己的 Agent 处理语音消息。帖子没给准确率、延迟或成本实测。",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/garrytan/status/2133334907284070621",
+              "publishedAt": "2026-12-16T22:54:11Z"
+            }
+          ]
+        },
+        {
+          "title": "补选｜把语言运行时从应用镜像里拆出去",
+          "originalTitle": "Brewlet, with Bruno Borges",
+          "source": "Kubernetes Podcast from Google",
+          "sourceName": "Kubernetes Podcast from Google",
+          "sourceType": "podcast",
+          "category": "技术实践",
+          "url": "https://kubernetespodcast.com/episode/274-brewlet/",
+          "publishedAt": "2026-12-11",
+          "authorBackground": "Bruno Borges（Brewlet 项目贡献者，受访分享语言运行时与平台镜像治理）",
+          "summary": "常规做法是给每个应用镜像带上相同语言运行时；有新安全修复时，各应用团队得重新构建并发布。Bruno Borges 介绍 Brewlet 的另一种边界：平台定义允许的运行时镜像、预先拉到节点，应用独立交付产物；不同版本的副本要按工作负载启用的版本固定，而不直接混跑标签最新版本。这里缩短的是节点找运行时的冷路径，不等于运行中的进程自动热切换，也不是 Kubernetes 1.38 动态容器能力。",
+          "detail": "12 月 11 日发布，为本期相关主题补选，非今日首发。按官方逐字稿转述。Bruno Borges 谈到复用缓存时说：“it still requires a first application to be deployed”。"
+        },
+        {
+          "title": "Kubernetes 1.38：Pod 已经运行，还能按需加普通容器",
+          "originalTitle": "Kubernetes v1.38: The Lotus of the Heart",
+          "source": "Kubernetes v1.38 Release Team",
+          "sourceName": "Kubernetes 官方博客",
+          "sourceType": "blog",
+          "category": "技术实践",
+          "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+          "publishedAt": "2026-12-16T16:26:03Z",
+          "summary": "1.38 默认关闭的 Dynamic Containers（Alpha）允许给符合条件的运行中 Linux Pod 加入或移除普通应用容器，而不重建整个 Pod。对短任务而言，可以先准备 Pod 和网络，真正收到任务时再加执行容器，仍要经过节点资源分配、镜像和进程启动。KEP 提的是从请求到执行代码低于 100 毫秒的设计目标，不是发布版本的实测。",
+          "detail": "Pod 级 CPU/内存原地调整与动态设备分配（DRA）的稳定功能是另外的改动，不能推导 GPU 热调整或跨租户隔离。图或视频若演示 warm pool，只能标机制示意。",
+          "additionalSources": [
+            {
+              "title": "动态容器文档",
+              "url": "https://kubernetes.io/docs/concepts/workloads/pods/dynamic-containers/"
+            },
+            {
+              "title": "KEP 5972：预热池目标",
+              "url": "https://www.k8s.dev/resources/keps/5972/#warm-pools-for-agentic-workloads"
+            },
+            {
+              "title": "v1.38.0 Release",
+              "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0"
+            }
+          ]
+        },
+        {
+          "title": "Claude OpenTelemetry 正式可用：移除 beta 请求头前先改查询",
+          "originalTitle": "Claude Platform release notes · December 16, 2026",
+          "source": "Claude Platform Docs",
+          "sourceName": "Anthropic 平台工程",
+          "sourceType": "blog",
+          "category": "技术实践",
+          "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry/api#migrate-from-the-beta",
+          "publishedAt": "2026-12-16",
+          "summary": "平台追踪正式版涉及两处互不相同的迁移：目的地状态接口里，去掉 beta 请求头后 last_error 等字段挪到 delivery_health.traces；Managed Agents 的上下文压缩追踪里，模型与 token 用量挪到子 anthropic.model_request span。升级 SDK 后，即使仍调用 beta 命名空间也不会自动带旧请求头。",
+          "detail": "检查健康状态看板与用量聚合两套查询。管道可能重复或丢失 span，不应作为严格账单。",
+          "additionalSources": [
+            {
+              "title": "12 月 16 日发布记录",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026"
+            }
+          ]
+        },
+        {
+          "title": "shanraisshan/claude-code-best-practice",
+          "starsToday": 753,
+          "language": "HTML",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "summary": "整理 Claude Code 的配置、技能与协作方式。",
+          "isNew": true,
+          "githubStatus": "new",
+          "firstIncludedAt": "2026-12-17",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": []
+        },
+        {
+          "title": "Zaneris/passenger",
+          "starsToday": 523,
+          "language": "C#",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/Zaneris/passenger",
+          "summary": "跨平台 .NET IDE，提供调试器、性能分析和供编程 Agent 使用的 MCP 服务。",
+          "isNew": true,
+          "githubStatus": "new",
+          "firstIncludedAt": "2026-12-17",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": []
+        },
+        {
+          "title": "Zie619/n8n-workflows",
+          "starsToday": 25,
+          "language": "Python",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/Zie619/n8n-workflows",
+          "summary": "n8n 工作流收集目录；导入之前仍应检查节点与权限。",
+          "isNew": true,
+          "githubStatus": "new",
+          "firstIncludedAt": "2026-12-17",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": []
+        },
+        {
+          "title": "heygen-com/hyperframes",
+          "starsToday": 2118,
+          "language": "TypeScript",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "历史窗口内出现 2 次（不含今天，非连续天数）。用 HTML 编排可复用的视频模板并渲染 MP4。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-12-15",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-12-15",
+            "2026-12-16"
+          ]
+        },
+        {
+          "title": "mattpocock/skills",
+          "starsToday": 1313,
+          "language": "Shell",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "历史窗口内出现 14 次（不含今天，非连续天数）。把开发工作流程拆成可复用的 Agent 技能。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-05",
+          "priorAppearanceCount": 14,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-06",
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-31",
+            "2026-11-04",
+            "2026-11-07",
+            "2026-11-08",
+            "2026-12-05",
+            "2026-12-06",
+            "2026-12-16"
+          ]
+        },
+        {
+          "title": "openai/plugins",
+          "starsToday": 620,
+          "language": "JavaScript",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/openai/plugins",
+          "summary": "历史窗口内出现 3 次（不含今天，非连续天数）。Codex 插件样例，包含清单、技能和 MCP 配置。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 3,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-12-16"
+          ]
+        },
+        {
+          "title": "wshobson/agents",
+          "starsToday": 221,
+          "language": "Python",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/wshobson/agents",
+          "summary": "历史窗口内出现 16 次（不含今天，非连续天数）。以 Markdown 形式编写可供多个编码 Agent 使用的技能和配置。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-21",
+          "priorAppearanceCount": 16,
+          "priorAppearanceDates": [
+            "2026-10-21",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04"
+          ]
+        },
+        {
+          "title": "anthropics/knowledge-work-plugins",
+          "starsToday": 196,
+          "language": "Python",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/anthropics/knowledge-work-plugins",
+          "summary": "历史窗口内出现 10 次（不含今天，非连续天数）。Claude Cowork 的知识工作插件集合。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-07",
+          "priorAppearanceCount": 10,
+          "priorAppearanceDates": [
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-21",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-10-24"
+          ]
+        },
+        {
+          "title": "jamwithai/production-agentic-rag-course",
+          "starsToday": 173,
+          "language": "Python",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "summary": "历史窗口内出现 2 次（不含今天，非连续天数）。Agentic RAG 的分阶段代码课程，把文档处理、检索和 Agent 工作流拆成独立实现，便于逐段验证。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-10-04",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-10-04",
+            "2026-10-05"
+          ]
+        },
+        {
+          "title": "google-research/timesfm",
+          "starsToday": 50,
+          "language": "Python",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/google-research/timesfm",
+          "summary": "历史窗口内出现 2 次（不含今天，非连续天数）。Google Research 的时间序列预测基础模型。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-09-05",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-12-14"
+          ]
+        },
+        {
+          "title": "vllm-project/vllm-ascend",
+          "starsToday": 6,
+          "language": "Python",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "category": "开源项目",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "summary": "历史窗口内出现 13 次（不含今天，非连续天数）。面向昇腾的 vLLM 硬件插件。",
+          "isNew": false,
+          "githubStatus": "returning",
+          "firstIncludedAt": "2026-11-22",
+          "priorAppearanceCount": 13,
+          "priorAppearanceDates": [
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "title": "AI Builders Digest — 2026-12-16",
       "summary": "Anthropic 的 Terraform provider 升级可能悄悄改变删除计划；Claude MCP 调用能接入分布式追踪；Harbor 的长任务评测把检查点前移。",
