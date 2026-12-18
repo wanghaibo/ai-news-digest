@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "cases": [
+    {
+      "id": "x-2132490804476153953",
+      "title": "独立 iOS 应用：AI 做短视频图文，作者手动发布",
+      "author": "jul（@julscales）",
+      "publishedAt": "2026-12-14T15:00:00Z",
+      "addedOn": "2026-12-18",
+      "period": "2026 年 12 月 1–13 日",
+      "amount": "$1,498",
+      "evidenceLevel": "创作者自报；正文与回复见公开索引，未独立核验营收",
+      "aiUse": "用自己的 Agent、Grokbot 和 Telegram bot 制作 TikTok 幻灯片，再由创作者手动发布；AI 用在获客素材制作，不是 App 的已确认功能。",
+      "monetization": "收入归属于创作者的首款消费级 iOS App。未公开 App 名、定价和这笔收入的具体收费结构。",
+      "notes": "原帖只写 $，未注明币种。这是作者报告的期间营收，不是利润，不能断言全由 AI 带来；不混用另报的月经常性收入。",
+      "xUrl": "https://x.com/julscales/status/2132490804476153953",
+      "sources": []
+    },
     {
       "id": "x-2130332563155640470",
       "title": "Stencil AI：把参考图变成纹身师能直接打印的线稿",
