@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -179,6 +179,42 @@
       "code": "https://github.com/bkotrys/advent-of-slop-17-sport-simulation/tree/642ee3413aa5e6fee7db8e22b9f0aabcf8ac7161",
       "prompt": "https://github.com/bkotrys/advent-of-slop-17-sport-simulation/blob/642ee3413aa5e6fee7db8e22b9f0aabcf8ac7161/artwork.txt",
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "github:highsierralabs/cyberpunk_alleyway_market",
+      "name": "Mercury Lane",
+      "author": "highsierralabs / Beerbrewing",
+      "published": "2026-12-16（核实到的源码提交，北京时间）",
+      "role": "作者用 1 个 GPT‑6.3 Astra 协调者和 4 个 Astra 执行者制作 Blender 赛博朋克夜市与 90 秒短片，Claude Opus 5.5 做两轮审阅。可查看可编辑场景、成片和构建记录。",
+      "original": "https://www.reddit.com/r/codex/comments/1ymalsq/i_had_astra_63_build_an_outdoor_market_scene/",
+      "demo": "https://github.com/highsierralabs/Cyberpunk_alleyway_market/blob/8eb2d74c31f5e32b4e55a20902214ab9d4436f6b/delivery/Mercury%20Lane.mp4",
+      "code": "https://github.com/highsierralabs/Cyberpunk_alleyway_market/tree/8eb2d74c31f5e32b4e55a20902214ab9d4436f6b",
+      "prompt": null,
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "github:chaotic-pendulum/gensokyo-3d",
+      "name": "幻想乡 3D · Gensokyo",
+      "author": "Chaotic-Pendulum / ClayChallen",
+      "published": "2026-12-16（核实到的源码提交，北京时间）",
+      "role": "作者标注 GPT‑6.3 Astra 编写程序化建模代码，交付 33 个可漫游区域、Blender 工程与短片《花落之前》。短片是 Blender 渲染，并非模型直接生成视频。",
+      "original": "https://github.com/Chaotic-Pendulum/Gensokyo-3D/blob/0f4b4c13c4bd850d8136ff0e98b4234c78c7b6a1/README.md",
+      "demo": "https://github.com/Chaotic-Pendulum/Gensokyo-3D/releases/tag/film-4k-v1.0",
+      "code": "https://github.com/Chaotic-Pendulum/Gensokyo-3D/tree/0f4b4c13c4bd850d8136ff0e98b4234c78c7b6a1",
+      "prompt": null,
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "github:witnesstodark/broken-sky",
+      "name": "World of Oldcraft: The Broken Sky",
+      "author": "Stefan 3D AI",
+      "published": "2026-12-16（作者新版发布帖）",
+      "role": "作者称 GPT‑6.3 Astra 负责最后打磨，有 12 个 Agent 并行；Claude Fable 5.2 和 Opus 5.5 做代码、关卡和测试，GPT‑6.2 Astra 参与早期审阅。与 Fable 栏为同一款 Unreal 游戏。",
+      "original": "https://www.reddit.com/r/TopologyAI/comments/1ymcvtr/this_is_what_21000_of_gpt63_astra_and_fable_52/",
+      "demo": "https://witnesstodark.itch.io/the-broken-sky",
+      "code": "https://github.com/witnesstodark/broken-sky/tree/6d76844bbeaf478773c5150b855a810da20c7813",
+      "prompt": null,
+      "addedOn": "2026-12-18"
     }
   ]
 }
