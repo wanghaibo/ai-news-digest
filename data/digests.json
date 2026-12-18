@@ -2,6 +2,728 @@
   "schemaVersion": 1,
   "digests": [
     {
+      "date": "2026-12-18",
+      "title": "AI Builders Digest — 2026-12-18",
+      "summary": "PyTorch 2.16 扩大预编译能覆盖的情况；新进程可加载已编译产物，但没覆盖的输入仍需单独验证。",
+      "sourceNotes": "北京时间 17:00 截稿。X 固定快照截至 14:26，16 个账号、38 帖，其中 37 帖在窗口内；另补查公开索引中的编程 Agent、应用与开源推理、厂商开发者账号，核对 Sherwin Wu、Katelyn Lesse、Amin Vahdat 和 Lianmin Zheng，未确认其窗口内合格原帖。官方开发者账号另计，不等同负责人发帖；热度未核实。播客为明确标注的往期补充。未核实同日公众号的原文、日期和直链。",
+      "timezone": "Asia/Shanghai",
+      "retrievedAt": "2026-12-18T09:00:00Z",
+      "githubHistory": {
+        "priorTrackedDays": 69,
+        "newLabel": "首次收录于本日报",
+        "note": "共核对 69 个非连续历史观测日（2026-09-05 至 2026-12-17）；首次收录不等于首次上榜。"
+      },
+      "githubRankingNote": "12 月 18 日 16:59 北京时间，GitHub Trending Daily 全语言、Python 与 Jupyter Notebook 榜合并去重，分组按页面所见当日增星排序。",
+      "contentStats": {
+        "xAuthors": 3,
+        "xOfficialAccounts": 3,
+        "xAccounts": 6,
+        "xPosts": 7,
+        "xItems": 7,
+        "podcastEpisodes": 1,
+        "officialArticles": 5,
+        "wechatArticles": 0,
+        "githubProjects": 21,
+        "githubFirstIncluded": 5,
+        "githubReturningInTrackedHistory": 16,
+        "totalItems": 34
+      },
+      "items": [
+        {
+          "title": "Guillermo Rauch · X 原帖",
+          "authorName": "Guillermo Rauch",
+          "authorBackground": "Vercel 创始人兼 CEO",
+          "source": "X / Guillermo Rauch",
+          "category": "技术实践",
+          "url": "https://x.com/rauchg/status/2133712718234583402",
+          "publishedAt": "2026-12-17T23:55:29.000Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/rauchg/status/2133712718234583402",
+              "publishedAt": "2026-12-17T23:55:29.000Z"
+            }
+          ],
+          "summary": "Guillermo Rauch 用一个让 AI 模型持续下棋的应用测试 Vercel Workflow 的持久执行：每回合是一个步骤，即使模型调用失败或执行进程崩溃，工作流也能继续。启用 QuickJS 快照后，恢复不必重放完整历史，单场对局理论上可持续累积步骤。"
+        },
+        {
+          "title": "Claude · X 原帖",
+          "authorName": "Claude",
+          "authorBackground": "Anthropic 的 Claude 产品官方账号",
+          "source": "X / Claude",
+          "category": "产品发布",
+          "url": "https://x.com/claudeai/status/2133640163351777650",
+          "publishedAt": "2026-12-17T19:07:10.000Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/claudeai/status/2133640163351777650",
+              "publishedAt": "2026-12-17T19:07:10.000Z"
+            }
+          ],
+          "summary": "Anthropic 开放 Enterprise Frontier Safeguards 公测。基于 Claude Platform 开发产品的公司，可向符合资格的客户提供零数据保留（ZDR），不是所有客户默认开启。"
+        },
+        {
+          "title": "Dan Shipper · X 原帖",
+          "authorName": "Dan Shipper",
+          "authorBackground": "Every 联合创始人兼 CEO",
+          "source": "X / Dan Shipper",
+          "category": "技术实践",
+          "url": "https://x.com/danshipper/status/2133657300233748901",
+          "publishedAt": "2026-12-17T20:15:16.000Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/danshipper/status/2133657300233748901",
+              "publishedAt": "2026-12-17T20:15:16.000Z"
+            }
+          ],
+          "summary": "Dan Shipper 转述 Every 的文稿校订实验：GPT-6.3 Astra Persistent 与 Astra 6.3 High、Astra 6.2 High 对比时，发现的有用修改多 36%。实验只覆盖 12 份稿件，每个模型设置在每份稿件上运行三次。"
+        },
+        {
+          "title": "Peter Yang · X 原帖",
+          "authorName": "Peter Yang",
+          "authorBackground": "Creator Economy 创办人、AI 教程与访谈作者",
+          "source": "X / Peter Yang",
+          "category": "技术实践",
+          "url": "https://x.com/petergyang/status/2133596873391002047",
+          "publishedAt": "2026-12-17T16:15:09.000Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/petergyang/status/2133596873391002047",
+              "publishedAt": "2026-12-17T16:15:09.000Z"
+            }
+          ],
+          "summary": "Peter Yang 发布了 Kevin Ngo 的客座教程，分享制作 90 年代动画风塔防游戏、类《黑暗之魂》的 3D 动作游戏和完全用代码绘制的恐龙短片的步骤与提示词。"
+        },
+        {
+          "title": "OpenAI Developers · X 原帖",
+          "authorName": "OpenAI Developers",
+          "authorBackground": "OpenAI 的开发者平台官方账号",
+          "source": "X / OpenAI Developers",
+          "category": "技术实践",
+          "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+          "publishedAt": "2026-12-17T22:28:29Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+              "publishedAt": "2026-12-17T22:28:29Z"
+            }
+          ],
+          "summary": "OpenAI Developers 介绍了 Exa 的插件，可在 ChatGPT 和 Codex 中使用 Agent 网页搜索。Exa 团队还用 OpenAI 模型构建 ATLAS，用于评测 Agent 从网页找到答案的能力。"
+        },
+        {
+          "title": "Claude Developers · X 原帖",
+          "authorName": "Claude Developers",
+          "authorBackground": "Anthropic 面向 Claude 开发者的官方账号",
+          "source": "X / Claude Developers",
+          "category": "产品发布",
+          "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+          "publishedAt": "2026-12-17T20:13:17Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+              "publishedAt": "2026-12-17T20:13:17Z"
+            }
+          ],
+          "summary": "Claude Code 桌面版开始推出任务进行中回复：用户可询问进度或追加请求，Claude 可在不打断原任务的情况下回复。官方提示需要更新桌面应用。"
+        },
+        {
+          "title": "Claude Developers · X 原帖",
+          "authorName": "Claude Developers",
+          "authorBackground": "Anthropic 面向 Claude 开发者的官方账号",
+          "source": "X / Claude Developers",
+          "category": "技术实践",
+          "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+          "publishedAt": "2026-12-17T19:07:00Z",
+          "sourceType": "x",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+              "publishedAt": "2026-12-17T19:07:00Z"
+            }
+          ],
+          "summary": "Claude Code 团队分享了内部使用 artifacts 的做法：用它验证假设、辅助设计决策、查看实时 KPI，以及维护会自行更新的评审队列。帖子还借这些案例讨论哪些 artifacts 值得长期保留。"
+        },
+        {
+          "title": "PyTorch 2.16：把覆盖到的编译工作留在新进程启动前",
+          "originalTitle": "PyTorch 2.16 Release Blog",
+          "source": "PyTorch",
+          "sourceName": "PyTorch 官方博客",
+          "sourceType": "blog",
+          "category": "技术实践",
+          "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+          "publishedAt": "2026-12-17T17:10:21Z",
+          "summary": "2.16 把预编译接口的默认跟踪器换成 DynamoTracer。预先运行多组代表性输入时，它可以记录实际走过的分支和图中断后的片段，并打包已编译的 Triton/C++ 内核；新进程可以载入这些产物。严格禁止临时编译时，覆盖不到且需要编译的输入会报错，不是任何形状都能直接用。",
+          "detail": "这是不稳定的上游 API，不是 vLLM 已接入的证明。vLLM 原本就支持复用编译缓存，比较时不能只拿空缓存做基线；加载权重以及首个有效输出仍需分别测量。时间采用同版本 GitHub Release 的 published_at。",
+          "additionalSources": [
+            {
+              "title": "v2.16.0 发布记录",
+              "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+            },
+            {
+              "title": "PyTorch 编译接口文档（main）",
+              "url": "https://docs.pytorch.org/docs/main/torch.compiler_api.html"
+            },
+            {
+              "title": "vLLM 编译缓存设计",
+              "url": "https://docs.vllm.ai/en/stable/design/torch_compile/"
+            }
+          ]
+        },
+        {
+          "title": "Mistral 5 Nano/Flash 开放权重预览",
+          "source": "Mistral",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "publishedAt": "2026-12-17T18:26:27.020Z",
+          "timeUrl": "https://x.com/MistralAI/status/2133629913743663493",
+          "timeBasis": "厂商 X 发帖 ID 时间，官方文章只显示 12/17 日期；原帖 URL 通过第三方嵌入/链接获取，原页直读受限。",
+          "summary": "两款与 NVIDIA 共同预训练、由 Mistral 后训练的 MoE，均支持 1M 上下文。Nano 95.2B/6.7B 激活，官方给出单卡 H100/H200 路径；Flash 422.1B/24.1B。200 个训练留出的内部合并 PR 中 Flash 通过率 77%，Large 4 60%，不能当作外部项目保证。开放权重使用自定义许可，不是标准 MIT。",
+          "category": "产品发布",
+          "sourceType": "blog"
+        },
+        {
+          "title": "Inkling Interaction：工具另开分支，语音对话不断",
+          "source": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "publishedAt": "2026-12-17T19:46:15.688Z",
+          "timeUrl": "https://x.com/thinkymachines/status/2133649998873292857",
+          "timeBasis": "厂商 X 发帖 ID 时间，官方文章只显示 12/17 日期；原帖 URL 通过第三方嵌入/链接获取，原页直读受限。",
+          "summary": "主会话持续流式处理，推理/工具调用分叉到非流式分支，结果再汇回；也可把复杂任务交给独立后端。官方表中 τ-Voice 2.0 单独运行 78.9、接后端 88.4。Playground 面向符合条件的美国用户，API 仍仅开放给部分设计伙伴并接受候补。",
+          "category": "产品发布",
+          "sourceType": "blog"
+        },
+        {
+          "title": "Perplexity 编程 Agent 可以在同一个会话换模型",
+          "source": "Perplexity",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
+          "publishedAt": "2026-12-17T17:39:07.931Z",
+          "timeUrl": "https://x.com/perplexity_ai/status/2133618005741645871",
+          "timeBasis": "厂商 X 发帖 ID 时间，官方文章只显示 12/17 日期；原帖 URL 通过第三方嵌入/链接获取，原页直读受限。",
+          "summary": "Code Mode 把任务历史和工具上下文留在执行框架，可在同一任务中切换模型，或让两个模型分别写和审。Connected Devices 连接本地与远端，持久 Teammates 在关合笔记本后继续。官方内部 CobbleDB 案例迁移后批量读网页中位数 31.4→5.6ms，反映存储迁移，不是 Agent 性能增益。",
+          "category": "产品发布",
+          "sourceType": "blog"
+        },
+        {
+          "title": "Meta Muse Realtime Voice 开放 API：语音与后台工作分离",
+          "source": "Meta AI",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice",
+          "publishedAt": "2026-12-17T17:57:30.885Z",
+          "timeUrl": "https://x.com/MetaforDevs/status/2133622631865942501",
+          "timeBasis": "厂商 X 发帖 ID 时间，官方文章只显示 12/17 日期；原帖 URL 通过第三方嵌入/链接获取，原页直读受限。",
+          "summary": "语音模型一边继续对话，一边将查信息、复杂推理或工具工作委托给 Muse 文本模型或开发者自己的 Agent；结果插进下一次回复。语音层 $0.02/分钟，后端另算，按连接时长计费，静音也算。首发建议使用 11 种充分验证语言（含普通话）。",
+          "category": "产品发布",
+          "sourceType": "blog"
+        },
+        {
+          "category": "观点洞察",
+          "title": "为什么 95% 的 AI 采用率没有立刻加快发布？",
+          "source": "The Pragmatic Engineer",
+          "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+          "timeUrl": "https://podcasts.apple.com/ie/podcast/building-ai-agents-with-angie-jones/id1769051199?i=1000807875723",
+          "publishedAt": "2026-12-16T17:06:00Z",
+          "timeBasis": "Apple Podcasts；近期开窗外补充，不计入过去24小时",
+          "summary": "Goose 维护者 Angie Jones 回顾 Block：高采用率没立刻带来更快上线；实际改善是在团队把任务交给 Slack、CI 里的 Agent 之后。节目还区分了 Goose 的单测与端到端 eval。",
+          "sourceType": "podcast"
+        },
+        {
+          "title": "google-gemini/gemini-skills",
+          "summary": "把 Gemini API 的接入知识包装成编程 Agent 可安装的技能。通用 API 接入与语音、视频等能力分别维护，README 给出 Codex、Claude Code、Cursor 和 Antigravity 的接入方式；同一套技能可在不同编辑器里复用。仓库注明它不是 Google 正式支持的产品。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "category": "开源项目",
+          "githubStatus": "new",
+          "isNew": true,
+          "firstIncludedAt": "2026-12-18",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": [],
+          "language": "Python",
+          "starsToday": 265
+        },
+        {
+          "title": "Wan-Video/Wan2.1",
+          "summary": "开源视频生成模型，配套文本生成视频和图像生成视频的推理代码。仓库同时给出 1.3B 文生视频和 14B 模型的推理示例；多卡路径结合 FSDP 与序列并行，具体并行策略需要匹配模型的注意力头数或序列长度。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/Wan-Video/Wan2.1",
+          "category": "开源项目",
+          "githubStatus": "new",
+          "isNew": true,
+          "firstIncludedAt": "2026-12-18",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": [],
+          "language": "Python",
+          "starsToday": 51
+        },
+        {
+          "title": "MemPalace/mempalace",
+          "summary": "面向 AI 助手的可检索记忆库，可以索引工程文件和会话，再通过 CLI 或 MCP 把相关上下文找回来。默认使用内嵌 ChromaDB，也可改用 SQLite、Qdrant 或 pgvector；共享部署时，文档建议长期客户端共用一个 HTTP 服务，避免每条 stdio 连接各起进程。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/MemPalace/mempalace",
+          "category": "开源项目",
+          "githubStatus": "new",
+          "isNew": true,
+          "firstIncludedAt": "2026-12-18",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": [],
+          "language": "Python",
+          "starsToday": 20
+        },
+        {
+          "title": "Lifelong-Robot-Learning/LIBERO",
+          "summary": "面向机器人持续学习的仿真评测。仓库提供人工遥操作示范、任务加载、训练和评估示例，可按空间、物体、目标等任务套件比较迁移表现；仿真结果不等于真机泛化。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+          "category": "开源项目",
+          "githubStatus": "new",
+          "isNew": true,
+          "firstIncludedAt": "2026-12-18",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": [],
+          "language": "Jupyter Notebook",
+          "starsToday": 4
+        },
+        {
+          "title": "google-ai-edge/mediapipe-samples",
+          "summary": "Google AI Edge 的 MediaPipe 示例仓库。按平台提供可运行样例，便于验证输入预处理、任务 API 和结果处理如何串起来；样例是集成起点，不是跨设备性能结论。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/google-ai-edge/mediapipe-samples",
+          "category": "开源项目",
+          "githubStatus": "new",
+          "isNew": true,
+          "firstIncludedAt": "2026-12-18",
+          "priorAppearanceCount": 0,
+          "priorAppearanceDates": [],
+          "language": "Jupyter Notebook",
+          "starsToday": 0
+        },
+        {
+          "title": "mattpocock/skills",
+          "summary": "把需求澄清、测试驱动开发与代码审查等工程流程做成编程 Agent 技能。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/mattpocock/skills",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-09-05",
+          "priorAppearanceCount": 15,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-06",
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-31",
+            "2026-11-04",
+            "2026-11-07",
+            "2026-11-08",
+            "2026-12-05",
+            "2026-12-06",
+            "2026-12-16",
+            "2026-12-17"
+          ],
+          "language": "Shell",
+          "starsToday": 1347
+        },
+        {
+          "title": "shanraisshan/claude-code-best-practice",
+          "summary": "整理 Claude Code 的配置、技能与协作方式。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-12-17",
+          "priorAppearanceCount": 1,
+          "priorAppearanceDates": [
+            "2026-12-17"
+          ],
+          "language": "HTML",
+          "starsToday": 1265
+        },
+        {
+          "title": "openai/plugins",
+          "summary": "集中发布可供支持客户端安装的 OpenAI 插件。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/openai/plugins",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 4,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-12-16",
+            "2026-12-17"
+          ],
+          "language": "JavaScript",
+          "starsToday": 1248
+        },
+        {
+          "title": "obra/superpowers",
+          "summary": "将需求讨论、实现计划、测试与代码审查拆成可组合的开发技能。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/obra/superpowers",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 25,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11",
+            "2026-09-12",
+            "2026-10-16",
+            "2026-10-17",
+            "2026-10-31",
+            "2026-11-18",
+            "2026-11-19",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-16"
+          ],
+          "language": "Shell",
+          "starsToday": 571
+        },
+        {
+          "title": "Zaneris/passenger",
+          "summary": "跨平台 C#/.NET IDE，带回退调试、热重载和 AI 编程助手可调用的工具。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/Zaneris/passenger",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-12-17",
+          "priorAppearanceCount": 1,
+          "priorAppearanceDates": [
+            "2026-12-17"
+          ],
+          "language": "C#",
+          "starsToday": 386
+        },
+        {
+          "title": "jamwithai/production-agentic-rag-course",
+          "summary": "以课程代码演示 Agentic RAG 的构建和生产实践。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-10-04",
+          "priorAppearanceCount": 3,
+          "priorAppearanceDates": [
+            "2026-10-04",
+            "2026-10-05",
+            "2026-12-17"
+          ],
+          "language": "Python",
+          "starsToday": 374
+        },
+        {
+          "title": "vllm-project/vllm-ascend",
+          "summary": "为 vLLM 提供 Huawei Ascend 硬件后端的社区插件。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-11-22",
+          "priorAppearanceCount": 14,
+          "priorAppearanceDates": [
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-17"
+          ],
+          "language": "Python",
+          "starsToday": 136
+        },
+        {
+          "title": "anthropics/knowledge-work-plugins",
+          "summary": "为 Claude Cowork 提供面向不同知识工作角色的插件。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/anthropics/knowledge-work-plugins",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-10-07",
+          "priorAppearanceCount": 11,
+          "priorAppearanceDates": [
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-21",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-10-24",
+            "2026-12-17"
+          ],
+          "language": "Python",
+          "starsToday": 78
+        },
+        {
+          "title": "rasbt/LLMs-from-scratch",
+          "summary": "用 PyTorch 逐步实现 GPT 类模型的教程和配套代码。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/rasbt/LLMs-from-scratch",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-12-05",
+          "priorAppearanceCount": 6,
+          "priorAppearanceDates": [
+            "2026-12-05",
+            "2026-12-08",
+            "2026-12-09",
+            "2026-12-13",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 59
+        },
+        {
+          "title": "microsoft/AI-For-Beginners",
+          "summary": "以 12 周、24 课带初学者练习 AI 基础概念。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/microsoft/AI-For-Beginners",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-10-09",
+          "priorAppearanceCount": 12,
+          "priorAppearanceDates": [
+            "2026-10-09",
+            "2026-10-17",
+            "2026-10-18",
+            "2026-10-19",
+            "2026-10-21",
+            "2026-10-22",
+            "2026-10-24",
+            "2026-10-26",
+            "2026-11-04",
+            "2026-11-10",
+            "2026-11-18",
+            "2026-12-07"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 38
+        },
+        {
+          "title": "NirDiamant/RAG_Techniques",
+          "summary": "用独立 Notebook 演示多种检索增强生成技术。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/NirDiamant/RAG_Techniques",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-09-06",
+          "priorAppearanceCount": 16,
+          "priorAppearanceDates": [
+            "2026-09-06",
+            "2026-10-10",
+            "2026-10-11",
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-16",
+            "2026-10-19",
+            "2026-10-20",
+            "2026-10-22",
+            "2026-10-23",
+            "2026-10-31",
+            "2026-11-12",
+            "2026-11-18",
+            "2026-12-05",
+            "2026-12-10",
+            "2026-12-13"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 11
+        },
+        {
+          "title": "ed-donner/agents",
+          "summary": "Agent 工程课程配套的 Notebook 和示例。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/ed-donner/agents",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-09-05",
+          "priorAppearanceCount": 14,
+          "priorAppearanceDates": [
+            "2026-09-05",
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-12",
+            "2026-10-16",
+            "2026-10-22",
+            "2026-10-26",
+            "2026-11-10",
+            "2026-11-12",
+            "2026-11-18",
+            "2026-12-06",
+            "2026-12-11",
+            "2026-12-12",
+            "2026-12-13"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 8
+        },
+        {
+          "title": "datawhalechina/every-embodied",
+          "summary": "从 Python 入门讲解具身智能、机器人和视觉语言动作模型。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/datawhalechina/every-embodied",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-12-10",
+          "priorAppearanceCount": 2,
+          "priorAppearanceDates": [
+            "2026-12-10",
+            "2026-12-12"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 7
+        },
+        {
+          "title": "ageron/handson-mlp",
+          "summary": "用 Notebook 实践机器学习与深度学习基础。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/ageron/handson-mlp",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-10-04",
+          "priorAppearanceCount": 7,
+          "priorAppearanceDates": [
+            "2026-10-04",
+            "2026-10-05",
+            "2026-10-15",
+            "2026-11-10",
+            "2026-11-13",
+            "2026-12-05",
+            "2026-12-13"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 4
+        },
+        {
+          "title": "facebookresearch/dinov2",
+          "summary": "提供自监督视觉模型 DINOv2 的 PyTorch 代码和权重。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/facebookresearch/dinov2",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-09-09",
+          "priorAppearanceCount": 7,
+          "priorAppearanceDates": [
+            "2026-09-09",
+            "2026-09-10",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-12-05",
+            "2026-12-08",
+            "2026-12-09"
+          ],
+          "language": "Jupyter Notebook",
+          "starsToday": 3
+        },
+        {
+          "title": "mrdbourke/pytorch-deep-learning",
+          "summary": "配套 Notebook 和练习演示 PyTorch 深度学习流程。",
+          "sourceType": "github",
+          "source": "GitHub Trending",
+          "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+          "category": "开源项目",
+          "githubStatus": "returning",
+          "isNew": false,
+          "firstIncludedAt": "2026-11-22",
+          "priorAppearanceCount": 17,
+          "priorAppearanceDates": [
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28",
+            "2026-11-29",
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04",
+            "2026-12-07",
+            "2026-12-11",
+            "2026-12-13",
+            "2026-12-15"
+          ],
+          "language": "Jupyter Notebook"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "title": "AI Builders Digest — 2026-12-17",
       "summary": "Kubernetes 1.38 让已运行的 Linux Pod 按需加普通容器；Claude OpenTelemetry 转正，两处查询需迁移。",
