@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -215,6 +215,18 @@
       "code": "https://github.com/witnesstodark/broken-sky/tree/6d76844bbeaf478773c5150b855a810da20c7813",
       "prompt": null,
       "addedOn": "2026-12-18"
+    },
+    {
+      "id": "github:jakozaur/advent-of-slop-18-tower-defense",
+      "name": "Virus Siege II",
+      "author": "Jacek Migdal / jakozaur",
+      "published": "2026-12-18（作者源码提交，北京时间）",
+      "role": "九模型协作的浏览器塔防。GPT‑6.3 Astra 在 Codex 中统筹并实现模拟、界面、音效和测试；Fable 5.2 设计初版地图、制作其领地并参与早期集成。与 Fable 栏是同一个作品，不是模型单打对比。",
+      "original": "https://github.com/jakozaur/advent-of-slop-18-tower-defense/blob/4eeaef0df7aa98c2b06a89ccc574c84e6b7fe3e1/README.md",
+      "demo": "https://jakozaur.github.io/advent-of-slop-18-tower-defense/",
+      "code": "https://github.com/jakozaur/advent-of-slop-18-tower-defense/tree/4eeaef0df7aa98c2b06a89ccc574c84e6b7fe3e1",
+      "prompt": null,
+      "addedOn": "2026-12-19"
     }
   ]
 }
