@@ -2,6 +2,408 @@
   "schemaVersion": 1,
   "digests": [
     {
+      "date": "2026-12-19",
+      "title": "AI Builders Digest — 2026-12-19",
+      "summary": "Gemini Helium 上线，GPT‑Live‑1.2 能同时听、说、看。补录 GKE 百万 RL 沙箱、Anthropic Agent 团队研究与 Claude Conjectures；GitHub 值得看 Claude Code 的 MCP Skills 和 LiteLLM 的默认配置变化。",
+      "sourceNotes": [
+        "北京时间 2026-12-19 17:00 截稿，近 24 小时为主；明确分开标注以前发布的补录。",
+        "X 固定快照 14:25，北京时间，12 个账号、29 帖且均在窗口；另补查编程 Agent、实时语音、模型训练与厂商官方账号等。Sherwin Wu、Katelyn Lesse、Amin Vahdat、Lianmin Zheng 未核实到合格窗口内原帖，不等于没发；部分原帖依赖公开索引。热度未核实，不代表全站。",
+        "独立读取 Google Cloud AI Infrastructure、GKE release notes、Anthropic Institute、Anthropic Research、Claude Resources 及新品官方入口；Claude Conjectures 仅收录发布与资助说明。",
+        "11 个官方 GitHub 组织与重点仓库版本抽查，并补充默认 Trending 页面样本；不代表订阅组织完整变更流，也不把版本发布时间当仓库首发。未核实可收录的同日公众号原文。"
+      ],
+      "timezone": "Asia/Shanghai",
+      "retrievedAt": "2026-12-19T17:00:00+08:00",
+      "githubRankingNote": "官方 release 和历史补录是编辑精选，非热榜；有标增星者为默认 Trending 页面样本，页面未显示精确采样时刻。",
+      "contentStats": {
+        "xAuthors": 2,
+        "xOfficialAccounts": 5,
+        "xAccounts": 7,
+        "xPosts": 8,
+        "xItems": 7,
+        "podcastEpisodes": 1,
+        "officialArticles": 8,
+        "wechatArticles": 0,
+        "githubProjects": 11,
+        "totalItems": 27
+      },
+      "items": [
+        {
+          "title": "Josh Woodward · X 原帖",
+          "source": "X / Josh Woodward",
+          "sourceType": "x",
+          "category": "产品发布",
+          "authorName": "Josh Woodward",
+          "authorBackground": "Google Gemini、AI Studio 与 Labs 负责人",
+          "url": "https://x.com/joshwoodward/status/2133966794465632637",
+          "publishedAt": "2026-12-18T16:45:05Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/joshwoodward/status/2133966794465632637",
+              "publishedAt": "2026-12-18T16:45:05Z"
+            },
+            {
+              "url": "https://x.com/joshwoodward/status/2133975780048937262",
+              "publishedAt": "2026-12-18T17:20:47Z"
+            }
+          ],
+          "summary": "介绍 Gemini Helium，重点是更快、成本更低的多步骤任务。另宣布 Gemini 手机端语音播放速度可调，详见同账号另一条原帖。"
+        },
+        {
+          "title": "Thibault Sottiaux · X 原帖",
+          "source": "X / Thibault Sottiaux",
+          "sourceType": "x",
+          "category": "产品发布",
+          "authorName": "Thibault Sottiaux",
+          "authorBackground": "OpenAI 的 Codex 团队负责人",
+          "url": "https://x.com/thsottiaux/status/2134009075126161575",
+          "publishedAt": "2026-12-18T19:33:06Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/thsottiaux/status/2134009075126161575",
+              "publishedAt": "2026-12-18T19:33:06Z"
+            }
+          ],
+          "summary": "提到 GPT‑Live‑1.2 的实时语音和视频开始推送；功能依套餐和平台而异，不能理解为所有付费账号都已开通视频。"
+        },
+        {
+          "title": "Claude · X 原帖",
+          "source": "X / Claude",
+          "sourceType": "x",
+          "category": "产品发布",
+          "authorName": "Claude",
+          "authorBackground": "Anthropic 的 Claude 官方账号",
+          "url": "https://x.com/claudeai/status/2133949120301912506",
+          "publishedAt": "2026-12-18T15:34:51Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/claudeai/status/2133949120301912506",
+              "publishedAt": "2026-12-18T15:34:51Z"
+            }
+          ],
+          "summary": "分享艺术家 Boris Acket 的案例：制作实体装置前，用 Claude Code 搭了一个 3D 布面运动模拟来观察效果。"
+        },
+        {
+          "title": "TanStack · X 原帖",
+          "source": "X / TanStack",
+          "sourceType": "x",
+          "category": "产品发布",
+          "authorName": "TanStack",
+          "authorBackground": "TanStack 开源项目官方账号",
+          "url": "https://x.com/tan_stack/status/2134050886708281649",
+          "publishedAt": "2026-12-18T22:19:14Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/tan_stack/status/2134050886708281649",
+              "publishedAt": "2026-12-18T22:19:14Z"
+            }
+          ],
+          "summary": "推出面向 Agent 工作流的代码托管项目 Source，目前是私测候补，不是已全面开放的服务。"
+        },
+        {
+          "title": "LiveKit · X 原帖",
+          "source": "X / LiveKit",
+          "sourceType": "x",
+          "category": "产品发布",
+          "authorName": "LiveKit",
+          "authorBackground": "LiveKit 实时音视频基础设施官方账号",
+          "url": "https://x.com/livekit/status/2134014495383330907",
+          "publishedAt": "2026-12-18T19:54:38Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/livekit/status/2134014495383330907",
+              "publishedAt": "2026-12-18T19:54:38Z"
+            }
+          ],
+          "summary": "借语音 Agent 的评估说明，文本转录可能遗漏抢话和长停顿等现象；合适的配置可把原始音频提供给模型。"
+        },
+        {
+          "title": "OpenAI · X 原帖",
+          "source": "X / OpenAI",
+          "sourceType": "x",
+          "category": "产品发布",
+          "authorName": "OpenAI",
+          "authorBackground": "OpenAI 官方账号",
+          "url": "https://x.com/openai/status/2134016302587035725",
+          "publishedAt": "2026-12-18T20:01:49Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/openai/status/2134016302587035725",
+              "publishedAt": "2026-12-18T20:01:49Z"
+            }
+          ],
+          "summary": "发布一项内部早期研究，探索如何量化人能否跟上 Codex 研究会话中的关键决定，不代表已验证普遍的因果结论。"
+        },
+        {
+          "title": "Thinking Machines Lab · X 原帖",
+          "summary": "发布 TinkerBench，用 20 项任务观察 Agent 能否从头到尾完成微调，并一起比较效果与推理成本。结果是特定评测，不代表模型普遍能力。",
+          "category": "技术实践",
+          "source": "X / Thinking Machines Lab",
+          "sourceType": "x",
+          "authorName": "Thinking Machines Lab",
+          "authorBackground": "研发 Tinker 模型训练服务的 AI 实验室官方账号",
+          "xDisplay": "official-embed",
+          "url": "https://x.com/thinkymachines/status/2134054258844795086",
+          "publishedAt": "2026-12-18T22:32:38Z",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/thinkymachines/status/2134054258844795086",
+              "publishedAt": "2026-12-18T22:32:38Z"
+            }
+          ]
+        },
+        {
+          "title": "Atlassian：把工单上下文交给编码 Agent",
+          "summary": "访谈解释 Teamwork Graph 怎样把相关工单上下文带进编码工具，及如何保留工作会话。19:31–25:26 看上下文，32:52–37:01 看团队如何讨论 AI 改动经审阅后能留下多少。访谈由 Atlassian 赞助并协助安排，不把嘉宾口径当独立测评。",
+          "category": "技术实践",
+          "source": "Latent Space",
+          "sourceType": "podcast",
+          "url": "https://latent.space/p/atlassian/",
+          "publishedAt": "2026-12-18T15:00:00Z",
+          "additionalSources": [
+            {
+              "title": "访谈视频",
+              "url": "https://youtu.be/5AC_gIAjrtg"
+            }
+          ]
+        },
+        {
+          "title": "补录｜Google Cloud AI Infrastructure：百万 RL 沙箱的两套压测",
+          "summary": "28 秒是用非持久化数据库设置跑的突发；另一组开持久化，用 628 台 VM 模拟多轮任务，实现 101 万活跃沙箱，5 分钟内每秒 5,271 次启动或恢复。冷启动到首条指令 P95 680 毫秒，同节点恢复 P99 590 毫秒。",
+          "category": "技术实践",
+          "source": "Google Cloud AI Infrastructure",
+          "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s",
+          "publishedAt": "2026-12-17",
+          "sourceType": "blog",
+          "sourceName": "Google Cloud AI Infrastructure",
+          "additionalSources": [
+            {
+              "title": "官方复现条件",
+              "url": "https://github.com/gke-labs/env-rl/blob/main/benchmarking/swebench/REPRODUCING_1M.md#how-the-benchmark-works"
+            },
+            {
+              "title": "固定补丁验证",
+              "url": "https://github.com/gke-labs/env-rl/blob/main/benchmarking/swebench/README.md#what-this-benchmark-tests"
+            }
+          ],
+          "detail": "补录 12 月 18 日漏报。模拟负载没有模型服务：轻量命令之间用 180 秒等待模拟推理，异步把检查点写到本地内存文件系统。590 毫秒不是跨节点恢复，也不代表对象存储同步落盘；657 万模拟任务不是有效可评分 rollout。"
+        },
+        {
+          "title": "补录｜Anthropic Institute：Agent 多了，具体快在哪",
+          "summary": "Anthropic 的内部观察覆盖八个月；另有受控实验衡量团队到达同等质量的时间。团队规模、任务类型和额外开销影响结果，不能把单个任务的加速推广到所有工作。",
+          "category": "技术实践",
+          "source": "Anthropic Institute",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "publishedAt": "2026-12-15",
+          "sourceType": "blog",
+          "sourceName": "Anthropic Institute",
+          "additionalSources": [
+            {
+              "title": "完整技术报告",
+              "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf"
+            }
+          ]
+        },
+        {
+          "title": "补录｜Claude Conjectures：公开研究构想与资助计划",
+          "summary": "Anthropic 公布面向科研人员的开放研究构想与资助计划，宣布最高 1 亿美元资助。申请面向符合资格的学术或非营利机构研究人员，不是 Claude 聊天产品新增功能，也不是已验证的科学发现。",
+          "category": "产品发布",
+          "source": "Anthropic Research",
+          "url": "https://www.anthropic.com/conjectures",
+          "publishedAt": "2026-12-17",
+          "sourceType": "blog",
+          "sourceName": "Anthropic Research"
+        },
+        {
+          "title": "GPT‑Live‑1.2：边看实时画面，边听、边说",
+          "summary": "新版本可以持续处理相机或共享屏幕的视频帧，同时继续听和说。复杂问题可委托其他模型。API 支持双工视频；ChatGPT 的相机和屏幕共享按套餐、设备分批开放。",
+          "category": "产品发布",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "publishedAt": "2026-12-18",
+          "sourceType": "blog",
+          "sourceName": "OpenAI",
+          "additionalSources": [
+            {
+              "title": "ChatGPT 版本说明",
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI：让交互界面跟着回答流式出现",
+          "summary": "Intelligent UI 用 Markdown 和一组带默认样式的 JSX 组件来拼界面，不让模型从头描述整套 UI。流式渲染会暂时闭合未写完的标记，让回答生成到一半也能显示。",
+          "category": "技术实践",
+          "source": "OpenAI Engineering",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "publishedAt": "2026-12-18",
+          "sourceType": "blog",
+          "sourceName": "OpenAI Engineering"
+        },
+        {
+          "title": "Gemini Helium：主打高频多步骤任务",
+          "summary": "Google 发布 Helium，支持 100 万 token 上下文，API 定价为每百万输入 token 1.50 美元、输出 7.50 美元。官方称内部真实编程测试中在中等思考档估算成本低 20%–30%；不是任意业务实测节省。",
+          "category": "产品发布",
+          "source": "Google Gemini",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publishedAt": "2026-12-18",
+          "sourceType": "blog",
+          "sourceName": "Google Gemini",
+          "additionalSources": [
+            {
+              "title": "模型文档",
+              "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+            }
+          ]
+        },
+        {
+          "title": "Morgan Stanley：让 Agent 查对账差异，不替财务拍板",
+          "summary": "Anthropic 客户案例称，系统上线首月处理了 18,000 项差异，跨系统寻找原因并把建议交给财务复核。数字是处理量，不是自动解决量或经独立验证的准确率。",
+          "category": "技术实践",
+          "source": "Claude Resources",
+          "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+          "publishedAt": "2026-12-18",
+          "sourceType": "blog",
+          "sourceName": "Claude Resources"
+        },
+        {
+          "title": "Google Cloud × Ai2：Olmo 在 TPU 上放量前先对齐两套训练栈",
+          "summary": "Google 披露，PyTorch Olmo-core 与 JAX MaxText 用同一数据加载器对齐损失和评测，再在 3,072 颗 TPU v4 上扩大训练。96.3% goodput 按活动时段计算，不等于整个项目周期利用率。非商用研究预览与日后全面开放区分。",
+          "category": "技术实践",
+          "source": "Google Cloud × Ai2",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
+          "publishedAt": "2026-12-18",
+          "sourceType": "blog",
+          "sourceName": "Google Cloud × Ai2",
+          "additionalSources": [
+            {
+              "title": "Ai2 先前披露",
+              "url": "https://allenai.org/blog/google-cloud-neurips"
+            }
+          ]
+        },
+        {
+          "title": "anthropics/claude-code",
+          "summary": "v2.1.353 将 MCP 服务发布的 Skills 转为正式可用；后台工作触发另一轮时，非交互 JSON 输出可以带回此前轮次的结果。",
+          "category": "开源项目",
+          "source": "GitHub / anthropics/claude-code",
+          "sourceType": "github",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "title": "anthropics/anthropic-sdk-python",
+          "summary": "v2.23.0 增加 MCP 工具结果中的图片内容块；消费者要区分文本和图片类型。TypeScript 版同一能力一起核对。",
+          "category": "开源项目",
+          "source": "GitHub / anthropics/anthropic-sdk-python",
+          "sourceType": "github",
+          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+          "publishedAt": "2026-12-18",
+          "additionalSources": [
+            {
+              "title": "TypeScript SDK 同项更新",
+              "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases/tag/sdk-v1.23.0"
+            }
+          ]
+        },
+        {
+          "title": "openai/openai-node",
+          "summary": "v7.79.0 更新实时音视频 SDK 契约，包括 WebRTC 视频及控制模型何时说话的参数；SDK 支持不等于所有产品账号都有权限。Python SDK v3.74.1 另减少流式响应累积文本的复制开销。",
+          "category": "开源项目",
+          "source": "GitHub / openai/openai-node",
+          "sourceType": "github",
+          "url": "https://github.com/openai/openai-node/releases/tag/v7.79.0",
+          "publishedAt": "2026-12-18",
+          "additionalSources": [
+            {
+              "title": "Python SDK v3.74.1",
+              "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1"
+            }
+          ]
+        },
+        {
+          "title": "openai/openai-agents-python",
+          "summary": "v0.28.0 加入可选 A2A 客户端，可按配置续订过期的 Streamable HTTP MCP 会话；本地 MCP 调用支持按 Agent 审批。",
+          "category": "开源项目",
+          "source": "GitHub / openai/openai-agents-python",
+          "sourceType": "github",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "title": "mistralai/mistral-vibe",
+          "summary": "v3.2.7 可从子代理面板停止单个或全部子代理；同一 MCP 服务命令在不同项目目录的工具缓存分开，实验性支持将大工具输出存到会话目录。",
+          "category": "开源项目",
+          "source": "GitHub / mistralai/mistral-vibe",
+          "sourceType": "github",
+          "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.7",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "title": "BerriAI/litellm",
+          "summary": "v1.114.2 将支出对账和提示缓存告警改为默认关闭，需分别开启实验选项。升级前要核查现有用量核对和告警是否依赖原默认。",
+          "category": "开源项目",
+          "source": "GitHub / BerriAI/litellm",
+          "sourceType": "github",
+          "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "anomalyco/opencode",
+          "summary": "v2.6.4 将大型工具输出保留头尾供模型快速判断，全文存档后可按需读取；另扩展 Web 浏览器支持。",
+          "category": "开源项目",
+          "source": "GitHub / anomalyco/opencode",
+          "sourceType": "github",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "title": "anthropics/rattle",
+          "summary": "补录：官方初始发布提交为北京时间 12 月 18 日 02:59，早于本期窗口。项目把系统代码与形式化规格、正确性证明结合，面向 x86，公开了工具链和示例。证明受规格、模型与假设约束，不等于整套生产系统已验证。",
+          "category": "开源项目",
+          "source": "GitHub / anthropics/rattle",
+          "sourceType": "github",
+          "url": "https://github.com/anthropics/rattle/commit/3237c1496bb7566637d2bacf51c67d8c984d4e56",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "openai/plugins",
+          "summary": "Codex 插件样例集合，展示 manifest 如何和 Skills、MCP 等插件组成部分打包。 Trending 采样增星 1136，不代表首发。",
+          "category": "开源项目",
+          "source": "GitHub / openai/plugins",
+          "sourceType": "github",
+          "url": "https://github.com/openai/plugins",
+          "publishedAt": null,
+          "starsToday": 1136
+        },
+        {
+          "title": "google-gemini/gemini-skills",
+          "summary": "把 Gemini API 与 SDK 的使用知识封装为 Agent Skills，供编码 Agent 按需加载。 Trending 采样增星 718，不代表首发。",
+          "category": "开源项目",
+          "source": "GitHub / google-gemini/gemini-skills",
+          "sourceType": "github",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "publishedAt": null,
+          "starsToday": 718
+        },
+        {
+          "title": "NVIDIA/physicsnemo",
+          "summary": "基于 PyTorch 构建和训练物理 AI 模型的开源框架。 Trending 采样增星 38，不代表首发。",
+          "category": "开源项目",
+          "source": "GitHub / NVIDIA/physicsnemo",
+          "sourceType": "github",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "publishedAt": null,
+          "starsToday": 38
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "title": "AI Builders Digest — 2026-12-18",
       "summary": "PyTorch 2.16 扩大预编译能覆盖的情况；新进程可加载已编译产物，但没覆盖的输入仍需单独验证。",
