@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "cases": [
+    {
+      "id": "x-2132446557794382320",
+      "title": "PostPeer：给社媒排期工具加上按额度使用的 AI 文案",
+      "author": "Jonathan Geiger（@JonathanGeige18）",
+      "publishedAt": "2026-12-14T12:04:11Z",
+      "addedOn": "2026-12-19",
+      "period": "12 月 19 日 Polar 核验快照所示近 30 天营收",
+      "amount": "US$13,297",
+      "evidenceLevel": "TrustMRR 通过 Polar 核验；原帖直读受限，以公开索引核对创始人自报",
+      "aiUse": "用户用 Gemini 拟社媒文案或生成图片，功能按额度计费；同产品还含非 AI 的社媒排期与发布。",
+      "monetization": "订阅或一次性额度购买；观察值为整个 PostPeer 产品营收，不是 AI 功能单项收入。",
+      "notes": "创始人 12 月 14 日自报的 US$9,000 MRR 是另一口径，并未用作实际收款依据；近 30 天营收不是利润。",
+      "xUrl": "https://x.com/JonathanGeige18/status/2132446557794382320",
+      "sources": [
+        {
+          "label": "Polar 核验营收记录",
+          "url": "https://trustmrr.com/startup/postpeer"
+        },
+        {
+          "label": "产品 AI 文案功能文档",
+          "url": "https://www.postpeer.dev/docs/api/ai/aiWriteContent"
+        },
+        {
+          "label": "原帖公开索引",
+          "url": "https://arrfounder.com/tweets/2132446557794382320"
+        }
+      ]
+    },
     {
       "id": "x-2132490804476153953",
       "title": "独立 iOS 应用：AI 做短视频图文，作者手动发布",
