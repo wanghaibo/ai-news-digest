@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -227,6 +227,18 @@
       "code": "https://github.com/jakozaur/advent-of-slop-18-tower-defense/tree/4eeaef0df7aa98c2b06a89ccc574c84e6b7fe3e1",
       "prompt": null,
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "github:bkotrys/advent-of-slop-19-your-own-sims",
+      "name": "Paw Haven · Psia Przystań",
+      "author": "bkotrys",
+      "published": "2026-12-20（作者源码提交，北京时间）",
+      "role": "作者标注用 Codex／GPT‑6.3 Astra 实现并测试这款 3D 狗狗生活模拟。可选角色、养狗、逛小镇；作者另用 ImageGen 做封面、肖像与图解地图。附的是图片提示词，不是整款游戏提示词。",
+      "original": "https://github.com/bkotrys/advent-of-slop-19-your-own-sims/blob/b91df61b0749b61a5901f6de2885fbdad73c1732/README.md",
+      "demo": "https://bkotrys.github.io/advent-of-slop-19-your-own-sims/",
+      "code": "https://github.com/bkotrys/advent-of-slop-19-your-own-sims/tree/b91df61b0749b61a5901f6de2885fbdad73c1732",
+      "prompt": "https://github.com/bkotrys/advent-of-slop-19-your-own-sims/blob/b91df61b0749b61a5901f6de2885fbdad73c1732/artwork.txt",
+      "addedOn": "2026-12-20"
     }
   ]
 }
