@@ -2,6 +2,313 @@
   "schemaVersion": 1,
   "digests": [
     {
+      "date": "2026-12-20",
+      "title": "AI Builders Digest — 2026-12-20",
+      "summary": "Google 给代码 Agent 发布共享代码图；vLLM 和 TensorRT‑LLM 的 KV 实验分别展示命中、恢复和尾延迟为什么不能只看一个数字。另有 Qwen Code、Codex 与 GKE 评测改动。",
+      "sourceNotes": [
+        "北京时间 12 月 20 日 17:00 截稿，主窗口 24 小时。历史研究资料标为补充，不写成今天新发布。",
+        "固定 X 快照 14:25:51，北京时间，14 个账号 29 帖，其中 27 帖在窗口。另查开发工具、开源模型和语音推理的公开原帖索引；快照到截稿仍不保证覆盖，Sherwin Wu、Katelyn Lesse、Amin Vahdat、Lianmin Zheng 未核实到窗口内合格原帖，不等于未发布。热度未核实。",
+        "独立核对 Google Cloud AI Infrastructure、GKE 发布说明、Anthropic Institute/Research/Newsroom、Claude Resources、OpenAI、Google DeepMind、Mistral、Qwen。Google 新增工具来自相邻 Databases 栏目，不混报为 GKE 更新。未核实合格同日公众号原文。",
+        "11 个公开 GitHub 组织的新建仓库查询及重点项目版本/PR 抽查。另读 Anthropic 和 GKE Labs 的公开组织事件各 3 页；截稿前样本 235 / 290 条、均未见 PublicEvent，最早只到 12 月 18 日 18:47 UTC / 09:13 UTC，均未覆盖完整 48 小时。旧仓转公开不能用仓库创建时间排除。"
+      ],
+      "timezone": "Asia/Shanghai",
+      "retrievedAt": "2026-12-20T17:00:00+08:00",
+      "githubRankingNote": "合并 PR 不是正式发布；增星只对应默认 GitHub Trending 页面显示，未取得精确采样时刻。",
+      "contentStats": {
+        "xAuthors": 5,
+        "xOfficialAccounts": 2,
+        "xAccounts": 7,
+        "xPosts": 8,
+        "xItems": 7,
+        "podcastEpisodes": 1,
+        "officialArticles": 2,
+        "wechatArticles": 0,
+        "githubProjects": 11,
+        "totalItems": 21
+      },
+      "items": [
+        {
+          "title": "Ryo Lu · X 原帖",
+          "source": "X / Ryo Lu",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "Ryo Lu",
+          "authorBackground": "Cursor 设计负责人、独立项目作者",
+          "url": "https://x.com/ryolu_/status/2134499713105920390",
+          "publishedAt": "2026-12-20T04:02:43Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/ryolu_/status/2134499713105920390",
+              "publishedAt": "2026-12-20T04:02:43Z"
+            }
+          ],
+          "summary": "日月潭浏览器场景新增多人同游玩法。作者称用 GPT‑6.3 Astra 制作，带实时天气、旅行和任务；这是已有项目扩展，不是初次上线。"
+        },
+        {
+          "title": "Aaron Levie · X 原帖",
+          "source": "X / Aaron Levie",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "Aaron Levie",
+          "authorBackground": "Box 联合创始人兼 CEO",
+          "url": "https://x.com/levie/status/2134492217263935788",
+          "publishedAt": "2026-12-20T03:32:56Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/levie/status/2134492217263935788",
+              "publishedAt": "2026-12-20T03:32:56Z"
+            }
+          ],
+          "summary": "认为让 Agent 真正融入旧流程需要重做分工和操作方式；原生围绕 Agent 建工作流的团队可能较少背负旧流程。是作者判断，不是普及率数据。"
+        },
+        {
+          "title": "Sam Altman · X 原帖",
+          "source": "X / Sam Altman",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "Sam Altman",
+          "authorBackground": "OpenAI 联合创始人兼 CEO",
+          "url": "https://x.com/sama/status/2134404866571399541",
+          "publishedAt": "2026-12-19T21:45:50Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/sama/status/2134404866571399541",
+              "publishedAt": "2026-12-19T21:45:50Z"
+            }
+          ],
+          "summary": "提及 Skydive 已上 Windows，一部分 Plus 用户在假期期间可访问；不等于所有 Plus 默认开通。"
+        },
+        {
+          "title": "Thariq Shihipar · X 原帖",
+          "source": "X / Thariq Shihipar",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "Thariq Shihipar",
+          "authorBackground": "参与 AI 开发工具的产品与工程实践，身份以其公开账号为准",
+          "url": "https://x.com/trq212/status/2134383291226787907",
+          "publishedAt": "2026-12-19T20:20:06Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/trq212/status/2134383291226787907",
+              "publishedAt": "2026-12-19T20:20:06Z"
+            }
+          ],
+          "summary": "作者说直播模式已上线，分享屏幕时对敏感输出有额外处理；他也说日常可能看不出差别。侧栏能否隐藏和该隐藏什么仍在讨论，不是已发布功能。"
+        },
+        {
+          "title": "vLLM · X 原帖",
+          "source": "X / vLLM",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "vLLM",
+          "authorBackground": "开源推理框架 vLLM 官方账号",
+          "url": "https://x.com/vllm_project/status/2134434815281869118",
+          "publishedAt": "2026-12-19T23:44:50Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/vllm_project/status/2134434815281869118",
+              "publishedAt": "2026-12-19T23:44:50Z"
+            },
+            {
+              "url": "https://x.com/vllm_project/status/2134434827659354585",
+              "publishedAt": "2026-12-19T23:44:53Z"
+            }
+          ],
+          "summary": "项目发布 Muse Glimmer 1.5 的首日推理适配，列出 NVIDIA、AMD 镜像及不同硬件配方；最大上下文、模态和并发按具体配置核对。"
+        },
+        {
+          "title": "Dan Vega · X 原帖",
+          "source": "X / Dan Vega",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "Dan Vega",
+          "authorBackground": "Spring 开发者布道师、JVM Wire 作者",
+          "url": "https://x.com/therealdanvega/status/2134341857177928093",
+          "publishedAt": "2026-12-19T17:35:27Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/therealdanvega/status/2134341857177928093",
+              "publishedAt": "2026-12-19T17:35:27Z"
+            }
+          ],
+          "summary": "发布 JVM Wire，聚合约 77 个来源里的 Java、Spring、AI 和 MCP 更新，并跟踪版本。站点另提供供 Agent 读取的入口。"
+        },
+        {
+          "title": "SGLang · X 原帖",
+          "source": "X / SGLang",
+          "sourceType": "x",
+          "category": "技术实践",
+          "authorName": "SGLang",
+          "authorBackground": "开源推理框架 SGLang 官方账号",
+          "url": "https://x.com/sgl_project/status/2134441472674160648",
+          "publishedAt": "2026-12-20T00:11:17Z",
+          "xDisplay": "official-embed",
+          "sourcePosts": [
+            {
+              "url": "https://x.com/sgl_project/status/2134441472674160648",
+              "publishedAt": "2026-12-20T00:11:17Z"
+            }
+          ],
+          "summary": "SGLang‑Omni 给 Cohere Transcribe 2 Nano 提供 OpenAI 兼容语音转录接口，支持 SSE；长音频可切段并行。不能把单 H100 测试外推为任意服务性能。"
+        },
+        {
+          "title": "Decoder｜实际使用效果，不等于厂商能力宣称",
+          "summary": "Nilay Patel 与 The Verge AI 记者 Hayden Field 在年终讨论中谈到，现有 AI 在不同任务上的能力不均，评估应看实际产品行为而不是只看宣称。属于访谈判断，不是模型对比实测。",
+          "source": "The Verge · Decoder",
+          "sourceType": "podcast",
+          "category": "观点洞察",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "SpannerCG：先查谁调用这个函数，再决定读哪些文件",
+          "summary": "Google Cloud 发布开源 SpannerCG。CI 把符号、调用和跨仓依赖索引成共享图，Agent 经 MCP 查相关调用链和代码片段。官方在公开仓库的内部 A/B 中报告最高少用 50% token、少调用工具 65%，不是所有项目的平均收益。无 SCIP 时是尽力按名称匹配，部署与更新成本另计。",
+          "source": "Google Cloud · Databases",
+          "sourceName": "Google Cloud · Databases",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "publishedAt": "2026-12-19",
+          "category": "技术实践",
+          "sourceType": "blog",
+          "additionalSources": [
+            {
+              "title": "开源仓库与索引限制",
+              "url": "https://github.com/cloudspannerecosystem/spannercg"
+            }
+          ]
+        },
+        {
+          "title": "Claude Economic Index 改为每月发布数据",
+          "summary": "研究院 12 月 15 日公告自该版起转为月更。最新一批覆盖到 2026 年 10 月，含 Chat/Cowork、第一方 API 和 Claude Code；通常在月末后约 45 天放出。这是补充资料，统计的是该产品使用记录，不代表全行业就业或生产率。",
+          "source": "Anthropic Institute",
+          "sourceName": "Anthropic Institute",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "publishedAt": "2026-12-15",
+          "category": "技术实践",
+          "sourceType": "blog"
+        },
+        {
+          "title": "vllm-project/vllm",
+          "summary": "合并 PR：P2P CPU KV 命中查询不再把所有命中块锁住，真正拉取时才锁；若所需块在中间消失，回退重算完整前缀。作者在 1 GiB 实验的查找超时由 26/30 降到 0/30，但没有复用到 KV；更大池的结果不同。非发布版，也不保证输出逐字一致。",
+          "source": "GitHub / vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm/pull/74689",
+          "publishedAt": "2026-12-20T08:55:28Z",
+          "category": "开源项目",
+          "sourceType": "github",
+          "additionalSources": [
+            {
+              "title": "RTX 5090 单卡适配另项 PR",
+              "url": "https://github.com/vllm-project/vllm/pull/75925"
+            }
+          ]
+        },
+        {
+          "title": "NVIDIA/TensorRT-LLM",
+          "summary": "合并 PR：KVCM2 增加可选的异步 NIXL 远端 KV I/O，默认仍同步。作者的跨机架实验中，保留缓存副本的异步组首 token 中位时间从 14.26 降到 3.41 秒，但吞吐下降、P99 变差。副本占容量，不是只打开异步就全赢。",
+          "source": "GitHub / NVIDIA/TensorRT-LLM",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/pull/24240",
+          "publishedAt": "2026-12-19T12:49:39Z",
+          "category": "开源项目",
+          "sourceType": "github"
+        },
+        {
+          "title": "openai/codex",
+          "summary": "合并 PR：可选的延迟上下文先告诉模型有哪些键，模型想用时才取对应值；取回内容仍要当成不可信输入。会话压缩或恢复后保留机制，不等于功能已面向所有用户开放。",
+          "source": "GitHub / openai/codex",
+          "url": "https://github.com/openai/codex/pull/69530",
+          "publishedAt": "2026-12-20T04:46:46Z",
+          "category": "开源项目",
+          "sourceType": "github"
+        },
+        {
+          "title": "gke-labs/env-rl",
+          "summary": "合并 PR：查找重跑的 Kubernetes Job Pod 时按控制器 UID 选新 Pod，避免在同名重跑时误读正在退出的旧 Pod 日志；UID 不可用时有回退。这是评测记录正确性修复，不是加速数据。",
+          "source": "GitHub / gke-labs/env-rl",
+          "url": "https://github.com/gke-labs/env-rl/pull/305",
+          "publishedAt": "2026-12-19T20:44:35Z",
+          "category": "开源项目",
+          "sourceType": "github"
+        },
+        {
+          "title": "sgl-project/sglang",
+          "summary": "合并 PR：让更多并行配置用 CUDA Graph 捕获后真实可用显存定 KV 池大小，将捕获缓冲与重放预留纳入口径。不承诺任何模型固定增长。",
+          "source": "GitHub / sgl-project/sglang",
+          "url": "https://github.com/sgl-project/sglang/pull/55307",
+          "publishedAt": "2026-12-20T05:13:34Z",
+          "category": "开源项目",
+          "sourceType": "github",
+          "additionalSources": [
+            {
+              "title": "另一并行配置 PR",
+              "url": "https://github.com/sgl-project/sglang/pull/55306"
+            }
+          ]
+        },
+        {
+          "title": "QwenLM/qwen-code",
+          "summary": "v0.30.8 的 Embedded Managed Agent Spring Boot Starter 是显式启用，数据库 schema 由部署方管理；外部工作区可固定 AgentDefinition 版本并记录摘要。该 Release 同时提醒 Managed runtime 打包和旧版数据库迁移限制，升级前先看说明。",
+          "source": "GitHub / QwenLM/qwen-code",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+          "publishedAt": "2026-12-19",
+          "category": "开源项目",
+          "sourceType": "github"
+        },
+        {
+          "title": "anomalyco/opencode",
+          "summary": "v2.6.5 增加终端端缓存数据和自定义发送/排队快捷键。",
+          "source": "GitHub / anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+          "publishedAt": "2026-12-19",
+          "category": "开源项目",
+          "sourceType": "github"
+        },
+        {
+          "title": "ggml-org/llama.cpp",
+          "summary": "b13526 优化 CUDA mma Flash Attention 中带索引偏置的头分组，覆盖 Turing 及更新架构；这不是端到端速度测试。",
+          "source": "GitHub / ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+          "publishedAt": "2026-12-19",
+          "category": "开源项目",
+          "sourceType": "github"
+        },
+        {
+          "title": "Leonxlnx/cinetic",
+          "summary": "面向代码驱动视频和动效的项目；为 Trending 页面采样，不是今天首发。",
+          "source": "GitHub / Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "publishedAt": null,
+          "category": "开源项目",
+          "sourceType": "github",
+          "starsToday": 1319
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "summary": "Rust 原生、本地优先的会议记录工具；为 Trending 页面采样，不是今天首发。",
+          "source": "GitHub / fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "publishedAt": null,
+          "category": "开源项目",
+          "sourceType": "github",
+          "starsToday": 595
+        },
+        {
+          "title": "NVIDIA/physicsnemo",
+          "summary": "PyTorch 物理 AI 框架；为 Trending 页面采样，不是今天首发。",
+          "source": "GitHub / NVIDIA/physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "publishedAt": null,
+          "category": "开源项目",
+          "sourceType": "github",
+          "starsToday": 304
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "title": "AI Builders Digest — 2026-12-19",
       "summary": "Gemini Helium 上线，GPT‑Live‑1.2 能同时听、说、看。补录 GKE 百万 RL 沙箱、Anthropic Agent 团队研究与 Claude Conjectures；GitHub 值得看 Claude Code 的 MCP Skills 和 LiteLLM 的默认配置变化。",
