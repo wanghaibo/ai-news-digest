@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-21",
   "cases": [
+    {
+      "id": "x-2131355067571945926",
+      "title": "MailCheap：用 Agent 写邮件草稿，按发送量卖订阅",
+      "author": "Marc Lou（@marclou）",
+      "publishedAt": "2026-12-11T11:47:01Z",
+      "addedOn": "2026-12-21",
+      "period": "12 月 21 日 Stripe 核验快照所示近 30 天营收",
+      "amount": "US$5,485",
+      "evidenceLevel": "TrustMRR 通过 Stripe 核验；创始人官网存档对应 X 原帖",
+      "aiUse": "创始人称用 AI Agent 辅助开发；客户也可让 Claude 或 ChatGPT 通过 MCP 起草邮件、按指定联系人的视角预览、发测试邮件和安排发送。",
+      "monetization": "面向邮件通讯创作者收费，订阅 US$19/月起，按发送量计费。",
+      "notes": "12 月 11 日创始人自报约 US$5,000 MRR，为另一口径。US$5,485 是整个产品的近 30 天营收，不是 AI 功能单项收入或利润。",
+      "xUrl": "https://x.com/marclou/status/2131355067571945926",
+      "sources": [
+        {
+          "label": "Stripe 核验营收记录",
+          "url": "https://trustmrr.com/startup/mailcheap"
+        },
+        {
+          "label": "MailCheap 官方 AI 助手文档",
+          "url": "https://mailcheap.ai/help/api-and-ai"
+        },
+        {
+          "label": "创始人官网原帖存档",
+          "url": "https://marclou.com/tweets/i-grew-mailcheap-from-0-to-5k-mrr-in-2-months"
+        }
+      ]
+    },
     {
       "id": "x-2132446557794382320",
       "title": "PostPeer：给社媒排期工具加上按额度使用的 AI 文案",
