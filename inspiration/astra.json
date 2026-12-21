@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "items": [
     {
       "id": "github:joji228/skyglide",
@@ -239,6 +239,30 @@
       "code": "https://github.com/bkotrys/advent-of-slop-19-your-own-sims/tree/b91df61b0749b61a5901f6de2885fbdad73c1732",
       "prompt": "https://github.com/bkotrys/advent-of-slop-19-your-own-sims/blob/b91df61b0749b61a5901f6de2885fbdad73c1732/artwork.txt",
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "x:2134596906563280927",
+      "name": "Rain Hollow",
+      "author": "Meng To",
+      "published": "2026-12-20 18:28（北京时间，作者 X）",
+      "role": "作者用 GPT‑6.3 Astra 制作程序化地牢，并用 Muse Video 2 研究动作、在 Three.js 重做 Boss 攻击。公开了地牢、动作、Boss 战的拆解与练习代码，不是整款游戏源码；未找到完整原始提示词。",
+      "original": "https://x.com/MengTo/status/2134596906563280927",
+      "demo": "https://x.com/MengTo/status/2134596906563280927",
+      "code": "https://github.com/MengTo/Skills/blob/d31559888b95b13c0a6fe63e802007746cc0ecb3/RAIN-HOLLOW.md",
+      "prompt": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "github:jinkgames/crossfall",
+      "name": "Crossfall",
+      "author": "Parsa Khaz / Jink Games",
+      "published": "2026-12-17（作者公开帖，历史补录）",
+      "role": "作者自述用 GPT‑6.3 Astra 参考老游戏录像，制作浏览器竞技场原型。现有作者仓库提供公开源码、在线试玩和演示，支持单机与多人；未独立复现制作过程。",
+      "original": "https://www.reddit.com/r/vibecoding/comments/1ymki39/i_let_gpt63_astra_watch_youtube_overnight_to/",
+      "demo": "https://jinkgames.com/crossfall/",
+      "code": "https://github.com/jinkgames/crossfall",
+      "prompt": null,
+      "addedOn": "2026-12-21"
     }
   ]
 }
